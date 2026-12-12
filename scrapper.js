@@ -80,7 +80,57 @@ function gabungkanUlasanAppStore(judul, isi) {
   return cleanIsi || cleanJudul;
 }
 
-async function ambilAppStore(maxPage = 10) {
+// async function ambilAppStore(maxPage = 10) {
+//   const hasil = [];
+//   const platform = 'iOS (App Store)';
+
+//   for (let page = 1; page <= maxPage; page++) {
+//     const url = `https://itunes.apple.com/id/rss/customerreviews/page=${page}/id=${APPSTORE_ID}/sortBy=mostRecent/json`;
+//     try {
+//       const resp = await fetch(url, {
+//         headers: {
+//           'User-Agent': 'Mozilla/5.0 (compatible; MyAdMedikaReviewSync/1.0)',
+//           Accept: 'application/json',
+//         },
+//       });
+//       if (!resp.ok) {
+//         console.warn(`App Store page ${page} status HTTP: ${resp.status}`);
+//         break;
+//       }
+
+//       const json = await resp.json();
+//       const entries = json?.feed?.entry;
+//       if (!Array.isArray(entries)) break;
+
+//       const reviewsOnly = entries.filter((e) => e && typeof e === 'object' && e['im:rating']);
+//       if (reviewsOnly.length === 0) break;
+
+//       for (const item of reviewsOnly) {
+//         const tanggal = new Date(item.updated?.label || Date.now());
+//         const pengguna = item.author?.name?.label || 'Anonim';
+//         const ulasan = gabungkanUlasanAppStore(item.title?.label, item.content?.label);
+//         const rating = Number(item['im:rating']?.label) || 0;
+
+//         hasil.push({
+//           review_key: buatKey(platform, tanggal.toISOString(), pengguna, ulasan),
+//           tanggal: tanggal.toISOString(),
+//           pengguna,
+//           rating,
+//           ulasan,
+//           platform,
+//           kategori: kategorikanUlasan(ulasan),
+//         });
+//       }
+//     } catch (err) {
+//       console.warn(`App Store page ${page} error: ${err.message}`);
+//       break;
+//     }
+//   }
+
+//   console.log(`Jumlah ulasan mentah App Store: ${hasil.length}`);
+//   return hasil;
+// }
+async function ambilAppStore(maxPage = 5) {
   const hasil = [];
   const platform = 'iOS (App Store)';
 
@@ -100,10 +150,16 @@ async function ambilAppStore(maxPage = 10) {
 
       const json = await resp.json();
       const entries = json?.feed?.entry;
-      if (!Array.isArray(entries)) break;
+      if (!Array.isArray(entries)) {
+        if (page === 1) console.log('App Store: feed.entry kosong atau bukan array.');
+        break;
+      }
 
       const reviewsOnly = entries.filter((e) => e && typeof e === 'object' && e['im:rating']);
-      if (reviewsOnly.length === 0) break;
+      if (reviewsOnly.length === 0) {
+        if (page === 1) console.log('App Store: tidak ada ulasan baru di RSS feed saat ini.');
+        break;
+      }
 
       for (const item of reviewsOnly) {
         const tanggal = new Date(item.updated?.label || Date.now());

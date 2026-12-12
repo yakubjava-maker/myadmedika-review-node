@@ -2,14 +2,14 @@ name: Sync MyAdMedika Reviews
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
-  workflow_dispatch:
+    - cron: '0 */6 * * *' # Jalan setiap 6 jam (UTC)
+  workflow_dispatch: # Bisa dijalankan manual kapan saja dari tab Actions
 
 permissions:
   contents: write
 
 jobs:
-  scrape-and-sync:
+  sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -18,7 +18,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
+          cache: 'npm'
 
       - name: Install dependencies
         run: npm ci
@@ -28,10 +29,15 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: node scrapper.js
 
-      - name: Commit updated data.json
+      - name: Commit and push updated docs/data.json
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data.json
-          git diff --staged --quiet || git commit -m "chore: update reviews data"
-          git push
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan pada docs/data.json"
+          else
+            git commit -m "chore: update docs/data.json [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
