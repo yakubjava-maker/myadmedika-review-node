@@ -58,7 +58,7 @@
       </div>
       <div class="card">
         <div class="metric-label">Rata-Rata Rating</div>
-        <div class="metric-value" id="avgRating">0.0</div>
+        <div class="metric-value" id="avgRating">0.00 ★</div>
       </div>
       <div class="card">
         <div class="metric-label">Kategori IT (Kendala Teknis)</div>
@@ -94,8 +94,8 @@
         </select>
         <select id="platformFilter">
           <option value="ALL">Semua Platform</option>
-          <option value="Google Play">Google Play</option>
-          <option value="App Store">App Store</option>
+          <option value="Android (Play Store)">Android (Play Store)</option>
+          <option value="iOS (App Store)">iOS (App Store)</option>
         </select>
       </div>
       <div class="table-wrap">
@@ -104,7 +104,7 @@
             <tr>
               <th style="width:120px;">Tanggal</th>
               <th style="width:140px;">Pengguna</th>
-              <th style="width:110px;">Platform</th>
+              <th style="width:150px;">Platform</th>
               <th style="width:80px;">Rating</th>
               <th style="width:100px;">Kategori</th>
               <th>Ulasan</th>
@@ -119,14 +119,33 @@
   <script>
     let allReviews = [];
 
+    function getTanggalHari(row) {
+      if (row.tanggal_hari) return String(row.tanggal_hari).slice(0, 10);
+      if (row.tanggal_wib) return String(row.tanggal_wib).slice(0, 10);
+      if (row.tanggal) return String(row.tanggal).slice(0, 10);
+      return '';
+    }
+
+    function formatUpdatedAt(raw) {
+      if (!raw) return '';
+      const parsed = new Date(raw);
+      if (!Number.isNaN(parsed.getTime())) {
+        return parsed.toLocaleString('id-ID', { timeZone: 'Asia/Jakarta' }) + ' WIB';
+      }
+      return String(raw);
+    }
+
     async function loadDashboard() {
       try {
         const res = await fetch('./data.json?t=' + Date.now());
         const json = await res.json();
-        allReviews = Array.isArray(json) ? json : (json.reviews || []);
+        allReviews = Array.isArray(json)
+          ? json
+          : (json.rows || json.reviews || []);
 
-        const updatedText = json.updated_at
-          ? 'Terakhir diperbarui: ' + new Date(json.updated_at).toLocaleString('id-ID')
+        const formattedUpdate = formatUpdatedAt(json.updated_at);
+        const updatedText = formattedUpdate
+          ? 'Terakhir diperbarui: ' + formattedUpdate
           : 'Menampilkan ' + allReviews.length + ' ulasan';
         document.getElementById('lastUpdated').textContent = updatedText;
 
@@ -169,7 +188,7 @@
 
       const dailyMap = {};
       data.forEach(r => {
-        const day = (r.tanggal || '').slice(0, 10);
+        const day = getTanggalHari(r);
         if (!day) return;
         if (!dailyMap[day]) dailyMap[day] = { IT: 0, 'NON IT': 0 };
         dailyMap[day][r.kategori === 'IT' ? 'IT' : 'NON IT']++;
@@ -197,7 +216,7 @@
       const tbody = document.getElementById('reviewsTable');
       tbody.innerHTML = data.slice(0, 200).map(r => `
         <tr>
-          <td>${(r.tanggal || '').slice(0, 10)}</td>
+          <td>${escapeHtml(getTanggalHari(r))}</td>
           <td>${escapeHtml(r.pengguna || '-')}</td>
           <td>${escapeHtml(r.platform || '-')}</td>
           <td>${'★'.repeat(Number(r.rating || 0))}</td>
