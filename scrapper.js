@@ -93,7 +93,10 @@ async function ambilAppStore(maxPage = 10) {
           Accept: 'application/json',
         },
       });
-      if (!resp.ok) break;
+      if (!resp.ok) {
+        console.warn(`App Store page ${page} status HTTP: ${resp.status}`);
+        break;
+      }
 
       const json = await resp.json();
       const entries = json?.feed?.entry;
@@ -119,9 +122,7 @@ async function ambilAppStore(maxPage = 10) {
         });
       }
     } catch (err) {
-      if (page === 1) {
-        console.warn(`App Store gagal pada halaman 1: ${err.message}`);
-      }
+      console.warn(`App Store page ${page} error: ${err.message}`);
       break;
     }
   }
