@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Ulasan MyAdMedika</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --primary: #0f766e;
+      --it: #dc2626;
+      --nonit: #2563eb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 24px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: 1.5rem; color: var(--primary); }
+    .updated { font-size: 0.875rem; color: var(--muted); }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: var(--card); border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border: 1px solid var(--border); }
+    .metric-label { font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+    .metric-value { font-size: 1.75rem; font-weight: 700; }
+    .charts { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; margin-bottom: 24px; }
+    @media (max-width: 850px) { .charts { grid-template-columns: 1fr; } }
+    .chart-box { position: relative; height: 280px; }
+    .filters { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+    input, select { padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.9rem; background: #fff; }
+    input { flex: 1; min-width: 220px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #f8fafc; font-weight: 600; color: var(--muted); }
+    .badge { padding: 4px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; display: inline-block; }
+    .badge-it { background: #fee2e2; color: var(--it); }
+    .badge-nonit { background: #dbeafe; color: var(--nonit); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Monitoring Ulasan Aplikasi MyAdMedika</h1>
+        <div class="updated" id="lastUpdated">Memuat data...</div>
+      </div>
+    </header>
+
+    <!-- Ringkasan Metrik -->
+    <div class="metrics">
+      <div class="card">
+        <div class="metric-label">Total Ulasan</div>
+        <div class="metric-value" id="totalReviews">0</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Rata-Rata Rating</div>
+        <div class="metric-value" id="avgRating">0.0</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Kategori IT (Kendala Teknis)</div>
+        <div class="metric-value" style="color: var(--it);" id="totalIT">0</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Kategori NON IT</div>
+        <div class="metric-value" style="color: var(--nonit);" id="totalNonIT">0</div>
+      </div>
+    </div>
+
+    <!-- Grafik Kategori & Tren Harian -->
+    <div class="charts">
+      <div class="card">
+        <h3 style="margin-top:0;">Kategori IT vs NON IT</h3>
+        <div class="chart-box"><canvas id="categoryChart"></canvas></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Tren Ulasan Harian</h3>
+        <div class="chart-box"><canvas id="dailyChart"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Tabel Ulasan -->
+    <div class="card">
+      <h3 style="margin-top:0;">Daftar Ulasan Terbaru</h3>
+      <div class="filters">
+        <input type="text" id="searchInput" placeholder="Cari kata kunci ulasan atau nama pengguna..." />
+        <select id="categoryFilter">
+          <option value="ALL">Semua Kategori</option>
+          <option value="IT">IT</option>
+          <option value="NON IT">NON IT</option>
+        </select>
+        <select id="platformFilter">
+          <option value="ALL">Semua Platform</option>
+          <option value="Google Play">Google Play</option>
+          <option value="App Store">App Store</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:120px;">Tanggal</th>
+              <th style="width:140px;">Pengguna</th>
+              <th style="width:110px;">Platform</th>
+              <th style="width:80px;">Rating</th>
+              <th style="width:100px;">Kategori</th>
+              <th>Ulasan</th>
+            </tr>
+          </thead>
+          <tbody id="reviewsTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let allReviews = [];
+
+    async function loadDashboard() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        const json = await res.json();
+        allReviews = Array.isArray(json) ? json : (json.reviews || []);
+
+        const updatedText = json.updated_at
+          ? 'Terakhir diperbarui: ' + new Date(json.updated_at).toLocaleString('id-ID')
+          : 'Menampilkan ' + allReviews.length + ' ulasan';
+        document.getElementById('lastUpdated').textContent = updatedText;
+
+        renderMetrics(allReviews);
+        renderCharts(allReviews);
+        renderTable(allReviews);
+      } catch (err) {
+        document.getElementById('lastUpdated').textContent = 'Gagal memuat data.json. Pastikan workflow scraper sudah dijalankan.';
+        console.error(err);
+      }
+    }
+
+    function renderMetrics(data) {
+      const total = data.length;
+      const itCount = data.filter(r => r.kategori === 'IT').length;
+      const nonItCount = data.filter(r => r.kategori === 'NON IT').length;
+      const avg = total ? (data.reduce((sum, r) => sum + Number(r.rating || 0), 0) / total).toFixed(2) : '0.00';
+
+      document.getElementById('totalReviews').textContent = total.toLocaleString('id-ID');
+      document.getElementById('avgRating').textContent = avg + ' ★';
+      document.getElementById('totalIT').textContent = itCount.toLocaleString('id-ID');
+      document.getElementById('totalNonIT').textContent = nonItCount.toLocaleString('id-ID');
+    }
+
+    function renderCharts(data) {
+      const itCount = data.filter(r => r.kategori === 'IT').length;
+      const nonItCount = data.filter(r => r.kategori === 'NON IT').length;
+
+      new Chart(document.getElementById('categoryChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['IT', 'NON IT'],
+          datasets: [{
+            data: [itCount, nonItCount],
+            backgroundColor: ['#dc2626', '#2563eb']
+          }]
+        },
+        options: { responsive: true, maintainAspectRatio: false }
+      });
+
+      const dailyMap = {};
+      data.forEach(r => {
+        const day = (r.tanggal || '').slice(0, 10);
+        if (!day) return;
+        if (!dailyMap[day]) dailyMap[day] = { IT: 0, 'NON IT': 0 };
+        dailyMap[day][r.kategori === 'IT' ? 'IT' : 'NON IT']++;
+      });
+
+      const sortedDays = Object.keys(dailyMap).sort().slice(-30);
+      new Chart(document.getElementById('dailyChart'), {
+        type: 'bar',
+        data: {
+          labels: sortedDays,
+          datasets: [
+            { label: 'IT', data: sortedDays.map(d => dailyMap[d].IT), backgroundColor: '#dc2626' },
+            { label: 'NON IT', data: sortedDays.map(d => dailyMap[d]['NON IT']), backgroundColor: '#2563eb' }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } }
+        }
+      });
+    }
+
+    function renderTable(data) {
+      const tbody = document.getElementById('reviewsTable');
+      tbody.innerHTML = data.slice(0, 200).map(r => `
+        <tr>
+          <td>${(r.tanggal || '').slice(0, 10)}</td>
+          <td>${escapeHtml(r.pengguna || '-')}</td>
+          <td>${escapeHtml(r.platform || '-')}</td>
+          <td>${'★'.repeat(Number(r.rating || 0))}</td>
+          <td><span class="badge ${r.kategori === 'IT' ? 'badge-it' : 'badge-nonit'}">${r.kategori}</span></td>
+          <td>${escapeHtml(r.ulasan || '')}</td>
+        </tr>
+      `).join('');
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const cat = document.getElementById('categoryFilter').value;
+      const plat = document.getElementById('platformFilter').value;
+
+      const filtered = allReviews.filter(r => {
+        const matchCat = cat === 'ALL' || r.kategori === cat;
+        const matchPlat = plat === 'ALL' || r.platform === plat;
+        const matchText = !q ||
+          (r.ulasan || '').toLowerCase().includes(q) ||
+          (r.pengguna || '').toLowerCase().includes(q);
+        return matchCat && matchPlat && matchText;
+      });
+      renderTable(filtered);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    document.getElementById('searchInput').addEventListener('input', applyFilters);
+    document.getElementById('categoryFilter').addEventListener('change', applyFilters);
+    document.getElementById('platformFilter').addEventListener('change', applyFilters);
+
+    loadDashboard();
+  </script>
+</body>
+</html>
