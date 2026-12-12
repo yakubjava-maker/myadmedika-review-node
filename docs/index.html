@@ -26,9 +26,13 @@
     .card { background: var(--card); border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border: 1px solid var(--border); }
     .metric-label { font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
     .metric-value { font-size: 1.75rem; font-weight: 700; }
+    .metric-sub { font-size: 0.85rem; font-weight: 600; margin-top: 4px; color: var(--muted); }
     .charts { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; margin-bottom: 24px; }
     @media (max-width: 850px) { .charts { grid-template-columns: 1fr; } }
-    .chart-box { position: relative; height: 280px; }
+    .chart-box { position: relative; height: 260px; }
+    .pct-summary { display: flex; justify-content: space-around; gap: 12px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 0.9rem; font-weight: 600; }
+    .pct-it { color: var(--it); }
+    .pct-nonit { color: var(--nonit); }
     .filters { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
     input, select { padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.9rem; background: #fff; }
     input { flex: 1; min-width: 220px; }
@@ -53,8 +57,9 @@
     <!-- Ringkasan Metrik -->
     <div class="metrics">
       <div class="card">
-        <div class="metric-label">Total Ulasan</div>
+        <div class="metric-label">Total Ulasan (Play Store & App Store)</div>
         <div class="metric-value" id="totalReviews">0</div>
+        <div class="metric-sub" id="platformBreakdown">Android: 0 • iOS: 0</div>
       </div>
       <div class="card">
         <div class="metric-label">Rata-Rata Rating</div>
@@ -63,18 +68,24 @@
       <div class="card">
         <div class="metric-label">Kategori IT (Kendala Teknis)</div>
         <div class="metric-value" style="color: var(--it);" id="totalIT">0</div>
+        <div class="metric-sub pct-it" id="pctITMetric">0.0%</div>
       </div>
       <div class="card">
         <div class="metric-label">Kategori NON IT</div>
         <div class="metric-value" style="color: var(--nonit);" id="totalNonIT">0</div>
+        <div class="metric-sub pct-nonit" id="pctNonITMetric">0.0%</div>
       </div>
     </div>
 
     <!-- Grafik Kategori & Tren Harian -->
     <div class="charts">
       <div class="card">
-        <h3 style="margin-top:0;">Kategori IT vs NON IT</h3>
+        <h3 style="margin-top:0;">Persentase Kategori IT vs NON IT</h3>
         <div class="chart-box"><canvas id="categoryChart"></canvas></div>
+        <div class="pct-summary">
+          <span class="pct-it" id="pctITLabel">IT: 0% (0)</span>
+          <span class="pct-nonit" id="pctNonITLabel">NON IT: 0% (0)</span>
+        </div>
       </div>
       <div class="card">
         <h3 style="margin-top:0;">Tren Ulasan Harian</h3>
@@ -118,6 +129,8 @@
 
   <script>
     let allReviews = [];
+    let categoryChartInstance = null;
+    let dailyChartInstance = null;
 
     function getTanggalHari(row) {
       if (row.tanggal_hari) return String(row.tanggal_hari).slice(0, 10);
@@ -162,19 +175,32 @@
       const total = data.length;
       const itCount = data.filter(r => r.kategori === 'IT').length;
       const nonItCount = data.filter(r => r.kategori === 'NON IT').length;
+      const androidCount = data.filter(r => String(r.platform || '').toLowerCase().includes('android') || String(r.platform || '').toLowerCase().includes('play')).length;
+      const iosCount = data.filter(r => String(r.platform || '').toLowerCase().includes('ios') || String(r.platform || '').toLowerCase().includes('app store')).length;
       const avg = total ? (data.reduce((sum, r) => sum + Number(r.rating || 0), 0) / total).toFixed(2) : '0.00';
 
+      const pctIT = total ? ((itCount / total) * 100).toFixed(1) : '0.0';
+      const pctNonIT = total ? ((nonItCount / total) * 100).toFixed(1) : '0.0';
+
       document.getElementById('totalReviews').textContent = total.toLocaleString('id-ID');
+      document.getElementById('platformBreakdown').textContent =
+        `Android: ${androidCount.toLocaleString('id-ID')} • iOS: ${iosCount.toLocaleString('id-ID')}`;
       document.getElementById('avgRating').textContent = avg + ' ★';
       document.getElementById('totalIT').textContent = itCount.toLocaleString('id-ID');
       document.getElementById('totalNonIT').textContent = nonItCount.toLocaleString('id-ID');
+      document.getElementById('pctITMetric').textContent = `${pctIT}% dari total ulasan`;
+      document.getElementById('pctNonITMetric').textContent = `${pctNonIT}% dari total ulasan`;
+      document.getElementById('pctITLabel').textContent = `IT: ${pctIT}% (${itCount.toLocaleString('id-ID')})`;
+      document.getElementById('pctNonITLabel').textContent = `NON IT: ${pctNonIT}% (${nonItCount.toLocaleString('id-ID')})`;
     }
 
     function renderCharts(data) {
+      const total = data.length;
       const itCount = data.filter(r => r.kategori === 'IT').length;
       const nonItCount = data.filter(r => r.kategori === 'NON IT').length;
 
-      new Chart(document.getElementById('categoryChart'), {
+      if (categoryChartInstance) categoryChartInstance.destroy();
+      categoryChartInstance = new Chart(document.getElementById('categoryChart'), {
         type: 'doughnut',
         data: {
           labels: ['IT', 'NON IT'],
@@ -183,7 +209,21 @@
             backgroundColor: ['#dc2626', '#2563eb']
           }]
         },
-        options: { responsive: true, maintainAspectRatio: false }
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const val = Number(ctx.raw || 0);
+                  const pct = total ? ((val / total) * 100).toFixed(1) : '0.0';
+                  return ` ${ctx.label}: ${val.toLocaleString('id-ID')} (${pct}%)`;
+                }
+              }
+            }
+          }
+        }
       });
 
       const dailyMap = {};
@@ -195,7 +235,8 @@
       });
 
       const sortedDays = Object.keys(dailyMap).sort().slice(-30);
-      new Chart(document.getElementById('dailyChart'), {
+      if (dailyChartInstance) dailyChartInstance.destroy();
+      dailyChartInstance = new Chart(document.getElementById('dailyChart'), {
         type: 'bar',
         data: {
           labels: sortedDays,
