@@ -8,7 +8,7 @@ const { Pool } = pg;
 
 const PLAYSTORE_ID = 'com.admedika.v2admedika';
 const APPSTORE_ID = '6514323072';
-const KEYWORDS_IT = ['kendala aplikasi', 'login', 'otp', 'registrasi', 'akun', 'email'];
+const KEYWORDS_IT = ['kendala aplikasi', 'login', 'otp', 'registrasi', 'akun', 'email','muter','mobile','bugs','bug'];
 
 function kategorikanUlasan(teks) {
   if (!teks || typeof teks !== 'string') return 'NON IT';
