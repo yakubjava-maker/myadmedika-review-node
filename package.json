@@ -1,0 +1,14 @@
+{
+  "name": "myadmedika-review-node",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node scraper.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "google-play-scraper": "^10.1.4",
+    "pg": "^8.23.1"
+  }
+}
