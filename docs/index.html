@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dashboard Ulasan MyAdMedika</title>
+  <title>Dashboard Rating & Bintang MyAdMedika</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     :root {
@@ -12,6 +12,7 @@
       --text: #1e293b;
       --muted: #64748b;
       --primary: #0f766e;
+      --star: #d97706;
       --it: #dc2626;
       --nonit: #2563eb;
       --border: #e2e8f0;
@@ -22,11 +23,12 @@
     header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
     h1 { margin: 0; font-size: 1.5rem; color: var(--primary); }
     .updated { font-size: 0.875rem; color: var(--muted); }
-    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
     .card { background: var(--card); border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border: 1px solid var(--border); }
     .metric-label { font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
     .metric-value { font-size: 1.75rem; font-weight: 700; }
-    .metric-sub { font-size: 0.85rem; font-weight: 600; margin-top: 4px; color: var(--muted); }
+    .metric-sub { font-size: 0.85rem; font-weight: 600; margin-top: 6px; color: var(--muted); }
+    .metric-note { font-size: 0.75rem; color: var(--muted); margin-top: 6px; line-height: 1.35; }
     .charts { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; margin-bottom: 24px; }
     @media (max-width: 850px) { .charts { grid-template-columns: 1fr; } }
     .chart-box { position: relative; height: 260px; }
@@ -49,31 +51,33 @@
   <div class="container">
     <header>
       <div>
-        <h1>Monitoring Ulasan Aplikasi MyAdMedika</h1>
+        <h1>Monitoring Rating &amp; Bintang Aplikasi MyAdMedika</h1>
         <div class="updated" id="lastUpdated">Memuat data...</div>
       </div>
     </header>
 
-    <!-- Ringkasan Metrik -->
+    <!-- Ringkasan Rating & Bintang -->
     <div class="metrics">
       <div class="card">
-        <div class="metric-label">Total Ulasan (Play Store & App Store)</div>
-        <div class="metric-value" id="totalReviews">0</div>
-        <div class="metric-sub" id="platformBreakdown">Android: 0 • iOS: 0</div>
+        <div class="metric-label">Total Bintang / Penilaian</div>
+        <div class="metric-value" style="color: var(--star);" id="totalStars">0 ★</div>
+        <div class="metric-sub" id="platformStarsSub">Android: 0 • iOS: 0</div>
+        <div class="metric-note" id="ratingSourceNote">Menggunakan data penilaian tersedia.</div>
       </div>
       <div class="card">
         <div class="metric-label">Rata-Rata Rating</div>
         <div class="metric-value" id="avgRating">0.00 ★</div>
+        <div class="metric-sub" id="platformAvgSub">Android: 0.00 ★ • iOS: 0.00 ★</div>
       </div>
       <div class="card">
-        <div class="metric-label">Kategori IT (Kendala Teknis)</div>
+        <div class="metric-label">Kategori IT (Ulasan Tertulis)</div>
         <div class="metric-value" style="color: var(--it);" id="totalIT">0</div>
-        <div class="metric-sub pct-it" id="pctITMetric">0.0%</div>
+        <div class="metric-sub pct-it" id="pctITMetric">0.0% dari ulasan tertulis</div>
       </div>
       <div class="card">
-        <div class="metric-label">Kategori NON IT</div>
+        <div class="metric-label">Kategori NON IT (Ulasan Tertulis)</div>
         <div class="metric-value" style="color: var(--nonit);" id="totalNonIT">0</div>
-        <div class="metric-sub pct-nonit" id="pctNonITMetric">0.0%</div>
+        <div class="metric-sub pct-nonit" id="pctNonITMetric">0.0% dari ulasan tertulis</div>
       </div>
     </div>
 
@@ -88,14 +92,14 @@
         </div>
       </div>
       <div class="card">
-        <h3 style="margin-top:0;">Tren Ulasan Harian</h3>
+        <h3 style="margin-top:0;">Tren Rating / Ulasan Harian</h3>
         <div class="chart-box"><canvas id="dailyChart"></canvas></div>
       </div>
     </div>
 
     <!-- Tabel Ulasan -->
     <div class="card">
-      <h3 style="margin-top:0;">Daftar Ulasan Terbaru</h3>
+      <h3 style="margin-top:0;">Rincian Ulasan &amp; Rating</h3>
       <div class="filters">
         <input type="text" id="searchInput" placeholder="Cari kata kunci ulasan atau nama pengguna..." />
         <select id="categoryFilter">
@@ -116,7 +120,7 @@
               <th style="width:120px;">Tanggal</th>
               <th style="width:140px;">Pengguna</th>
               <th style="width:150px;">Platform</th>
-              <th style="width:80px;">Rating</th>
+              <th style="width:90px;">Rating</th>
               <th style="width:100px;">Kategori</th>
               <th>Ulasan</th>
             </tr>
@@ -159,10 +163,10 @@
         const formattedUpdate = formatUpdatedAt(json.updated_at);
         const updatedText = formattedUpdate
           ? 'Terakhir diperbarui: ' + formattedUpdate
-          : 'Menampilkan ' + allReviews.length + ' ulasan';
+          : 'Menampilkan ' + allReviews.length + ' data';
         document.getElementById('lastUpdated').textContent = updatedText;
 
-        renderMetrics(allReviews);
+        renderMetrics(allReviews, json.ratings_summary || null);
         renderCharts(allReviews);
         renderTable(allReviews);
       } catch (err) {
@@ -171,25 +175,55 @@
       }
     }
 
-    function renderMetrics(data) {
-      const total = data.length;
+    function renderMetrics(data, summary) {
+      const androidRows = data.filter(r => {
+        const p = String(r.platform || '').toLowerCase();
+        return p.includes('android') || p.includes('play');
+      });
+      const iosRows = data.filter(r => {
+        const p = String(r.platform || '').toLowerCase();
+        return p.includes('ios') || p.includes('app store');
+      });
+
+      const androidCount = summary?.android?.total_ratings ?? androidRows.length;
+      const iosCount = summary?.ios?.total_ratings ?? iosRows.length;
+      const totalRatings = Number(androidCount) + Number(iosCount);
+
+      const androidAvg = summary?.android?.avg_rating != null
+        ? Number(summary.android.avg_rating)
+        : (androidRows.length ? androidRows.reduce((s, r) => s + Number(r.rating || 0), 0) / androidRows.length : 0);
+
+      const iosAvg = summary?.ios?.avg_rating != null
+        ? Number(summary.ios.avg_rating)
+        : (iosRows.length ? iosRows.reduce((s, r) => s + Number(r.rating || 0), 0) / iosRows.length : 0);
+
+      const weightedAvg = summary?.avg_rating != null
+        ? Number(summary.avg_rating)
+        : (totalRatings
+            ? ((androidAvg * Number(androidCount)) + (iosAvg * Number(iosCount))) / totalRatings
+            : 0);
+
+      const reviewTotal = data.length;
       const itCount = data.filter(r => r.kategori === 'IT').length;
       const nonItCount = data.filter(r => r.kategori === 'NON IT').length;
-      const androidCount = data.filter(r => String(r.platform || '').toLowerCase().includes('android') || String(r.platform || '').toLowerCase().includes('play')).length;
-      const iosCount = data.filter(r => String(r.platform || '').toLowerCase().includes('ios') || String(r.platform || '').toLowerCase().includes('app store')).length;
-      const avg = total ? (data.reduce((sum, r) => sum + Number(r.rating || 0), 0) / total).toFixed(2) : '0.00';
+      const pctIT = reviewTotal ? ((itCount / reviewTotal) * 100).toFixed(1) : '0.0';
+      const pctNonIT = reviewTotal ? ((nonItCount / reviewTotal) * 100).toFixed(1) : '0.0';
 
-      const pctIT = total ? ((itCount / total) * 100).toFixed(1) : '0.0';
-      const pctNonIT = total ? ((nonItCount / total) * 100).toFixed(1) : '0.0';
+      document.getElementById('totalStars').textContent = `${totalRatings.toLocaleString('id-ID')} ★`;
+      document.getElementById('platformStarsSub').textContent =
+        `Android: ${Number(androidCount).toLocaleString('id-ID')} • iOS: ${Number(iosCount).toLocaleString('id-ID')}`;
+      document.getElementById('ratingSourceNote').textContent = summary
+        ? 'Menggunakan total penilaian (ratings) dari store.'
+        : 'Menggunakan jumlah data rating/ulasan yang tersimpan di database.';
 
-      document.getElementById('totalReviews').textContent = total.toLocaleString('id-ID');
-      document.getElementById('platformBreakdown').textContent =
-        `Android: ${androidCount.toLocaleString('id-ID')} • iOS: ${iosCount.toLocaleString('id-ID')}`;
-      document.getElementById('avgRating').textContent = avg + ' ★';
+      document.getElementById('avgRating').textContent = `${weightedAvg.toFixed(2)} ★`;
+      document.getElementById('platformAvgSub').textContent =
+        `Android: ${androidAvg.toFixed(2)} ★ • iOS: ${iosAvg.toFixed(2)} ★`;
+
       document.getElementById('totalIT').textContent = itCount.toLocaleString('id-ID');
       document.getElementById('totalNonIT').textContent = nonItCount.toLocaleString('id-ID');
-      document.getElementById('pctITMetric').textContent = `${pctIT}% dari total ulasan`;
-      document.getElementById('pctNonITMetric').textContent = `${pctNonIT}% dari total ulasan`;
+      document.getElementById('pctITMetric').textContent = `${pctIT}% dari ulasan tertulis`;
+      document.getElementById('pctNonITMetric').textContent = `${pctNonIT}% dari ulasan tertulis`;
       document.getElementById('pctITLabel').textContent = `IT: ${pctIT}% (${itCount.toLocaleString('id-ID')})`;
       document.getElementById('pctNonITLabel').textContent = `NON IT: ${pctNonIT}% (${nonItCount.toLocaleString('id-ID')})`;
     }
