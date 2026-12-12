@@ -27,30 +27,57 @@ function buatKey(platform, tanggalIso, pengguna, ulasan) {
     .digest('hex');
 }
 
-async function ambilPlayStore() {
-  const res = await gplay.reviews({
-    appId: PLAYSTORE_ID,
-    lang: 'id',
-    country: 'id',
-    sort: gplay.sort.NEWEST,
-    num: 500,
-  });
+async function ambilPlayStore(targetCount = 1200) {
+  const hasil = [];
+  const platform = 'Android (Play Store)';
+  let nextToken = undefined;
+  let putaran = 0;
 
-  return (res.data || []).map((item) => {
-    const tanggal = new Date(item.date || Date.now());
-    const pengguna = item.userName || '';
-    const ulasan = item.content || '';
-    const platform = 'Android (Play Store)';
-    return {
-      review_key: buatKey(platform, tanggal.toISOString(), pengguna, ulasan),
-      tanggal: tanggal.toISOString(),
-      pengguna,
-      rating: Number(item.score) || 0,
-      ulasan,
-      platform,
-      kategori: kategorikanUlasan(ulasan),
-    };
-  });
+  while (hasil.length < targetCount && putaran < 15) {
+    putaran += 1;
+    const res = await gplay.reviews({
+      appId: PLAYSTORE_ID,
+      lang: 'id',
+      country: 'id',
+      sort: gplay.sort.NEWEST,
+      num: 500,
+      paginate: true,
+      ...(nextToken ? { nextPaginationToken: nextToken } : {}),
+    });
+
+    const batch = res.data || [];
+    if (batch.length === 0) break;
+
+    for (const item of batch) {
+      const tanggal = new Date(item.date || Date.now());
+      const pengguna = item.userName || '';
+      const ulasan = item.content || '';
+
+      hasil.push({
+        review_key: buatKey(platform, tanggal.toISOString(), pengguna, ulasan),
+        tanggal: tanggal.toISOString(),
+        pengguna,
+        rating: Number(item.score) || 0,
+        ulasan,
+        platform,
+        kategori: kategorikanUlasan(ulasan),
+      });
+    }
+
+    nextToken = res.paginationToken;
+    if (!nextToken) break;
+  }
+
+  return hasil;
+}
+
+function gabungkanUlasanAppStore(judul, isi) {
+  const cleanJudul = (judul || '').trim();
+  const cleanIsi = (isi || '').trim();
+  if (cleanJudul && cleanIsi && cleanJudul.toLowerCase() !== cleanIsi.toLowerCase()) {
+    return `${cleanJudul} — ${cleanIsi}`;
+  }
+  return cleanIsi || cleanJudul;
 }
 
 async function ambilAppStore(maxPage = 10) {
@@ -60,8 +87,14 @@ async function ambilAppStore(maxPage = 10) {
   for (let page = 1; page <= maxPage; page++) {
     const url = `https://itunes.apple.com/id/rss/customerreviews/page=${page}/id=${APPSTORE_ID}/sortBy=mostRecent/json`;
     try {
-      const resp = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+      const resp = await fetch(url, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; MyAdMedikaReviewSync/1.0)',
+          Accept: 'application/json',
+        },
+      });
       if (!resp.ok) break;
+
       const json = await resp.json();
       const entries = json?.feed?.entry;
       if (!Array.isArray(entries)) break;
@@ -71,8 +104,8 @@ async function ambilAppStore(maxPage = 10) {
 
       for (const item of reviewsOnly) {
         const tanggal = new Date(item.updated?.label || Date.now());
-        const pengguna = item.author?.name?.label || '';
-        const ulasan = item.content?.label || '';
+        const pengguna = item.author?.name?.label || 'Anonim';
+        const ulasan = gabungkanUlasanAppStore(item.title?.label, item.content?.label);
         const rating = Number(item['im:rating']?.label) || 0;
 
         hasil.push({
@@ -85,10 +118,15 @@ async function ambilAppStore(maxPage = 10) {
           kategori: kategorikanUlasan(ulasan),
         });
       }
-    } catch {
+    } catch (err) {
+      if (page === 1) {
+        console.warn(`App Store gagal pada halaman 1: ${err.message}`);
+      }
       break;
     }
   }
+
+  console.log(`Jumlah ulasan mentah App Store: ${hasil.length}`);
   return hasil;
 }
 
@@ -102,7 +140,8 @@ async function main() {
 
   try {
     console.log('Mengambil ulasan Play Store & App Store...');
-    const [gpData, asData] = await Promise.all([ambilPlayStore(), ambilAppStore()]);
+    const [gpData, asData] = await Promise.all([ambilPlayStore(1200), ambilAppStore()]);
+    console.log(`Terambil -> Play Store: ${gpData.length}, App Store: ${asData.length}`);
     const allReviews = [...gpData, ...asData];
 
     const insertSql = `
@@ -123,7 +162,6 @@ async function main() {
       ]);
     }
 
-    // Ambil data terbaru dari PostgreSQL untuk dashboard GitHub Pages
     const { rows } = await pool.query(`
       SELECT
         to_char(tanggal AT TIME ZONE 'Asia/Jakarta', 'YYYY-MM-DD HH24:MI:SS') AS tanggal_wib,
@@ -135,7 +173,7 @@ async function main() {
         kategori
       FROM app_reviews
       ORDER BY tanggal DESC
-      LIMIT 1000
+      LIMIT 5000
     `);
 
     await fs.mkdir('docs', { recursive: true });

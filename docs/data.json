@@ -1,0 +1,3462 @@
+{
+  "updated_at": "12/12/2026, 12.43.35 WIB",
+  "total": 384,
+  "rows": [
+    {
+      "tanggal_wib": "2026-12-10 14:36:32",
+      "tanggal_hari": "2026-12-10",
+      "pengguna": "Poer Ady",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-12-10 08:38:09",
+      "tanggal_hari": "2026-12-10",
+      "pengguna": "Yopi Haliza",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-12-10 08:11:54",
+      "tanggal_hari": "2026-12-10",
+      "pengguna": "Eka hardianto",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-12-06 22:12:48",
+      "tanggal_hari": "2026-12-06",
+      "pengguna": "Tameka Jameson",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-12-01 16:22:58",
+      "tanggal_hari": "2026-12-01",
+      "pengguna": "Aris Aditya",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-11-28 08:50:50",
+      "tanggal_hari": "2026-11-28",
+      "pengguna": "yongki priyanto",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-11-21 07:15:06",
+      "tanggal_hari": "2026-11-21",
+      "pengguna": "Afif Irsyad",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-11-19 16:51:14",
+      "tanggal_hari": "2026-11-19",
+      "pengguna": "tanzil syafi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-11-17 14:37:10",
+      "tanggal_hari": "2026-11-17",
+      "pengguna": "ind put",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-11-11 21:10:11",
+      "tanggal_hari": "2026-11-11",
+      "pengguna": "leuhenas Nyong",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-11-10 05:16:10",
+      "tanggal_hari": "2026-11-10",
+      "pengguna": "DOR43MON",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-11-07 13:34:10",
+      "tanggal_hari": "2026-11-07",
+      "pengguna": "Yuliandi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-30 00:14:11",
+      "tanggal_hari": "2026-10-30",
+      "pengguna": "muhammad marthayasa",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-29 12:17:46",
+      "tanggal_hari": "2026-10-29",
+      "pengguna": "Raditya Darmawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-28 05:39:19",
+      "tanggal_hari": "2026-10-28",
+      "pengguna": "Hendri Silalahi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-22 20:28:20",
+      "tanggal_hari": "2026-10-22",
+      "pengguna": "Fauzi Dev",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-16 15:15:17",
+      "tanggal_hari": "2026-10-16",
+      "pengguna": "Benaya Oktaviandu",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-13 12:13:23",
+      "tanggal_hari": "2026-10-13",
+      "pengguna": "Agus Widodo",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-13 08:50:51",
+      "tanggal_hari": "2026-10-13",
+      "pengguna": "asep mustofa",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-09 16:49:49",
+      "tanggal_hari": "2026-10-09",
+      "pengguna": "Margondeng",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-08 17:14:51",
+      "tanggal_hari": "2026-10-08",
+      "pengguna": "Gita Kristina",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-05 14:21:19",
+      "tanggal_hari": "2026-10-05",
+      "pengguna": "Hidayati -",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-10-01 13:11:12",
+      "tanggal_hari": "2026-10-01",
+      "pengguna": "Nur fadilah Princes",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-09-18 07:30:32",
+      "tanggal_hari": "2026-09-18",
+      "pengguna": "NETY AGS",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-09-13 18:29:15",
+      "tanggal_hari": "2026-09-13",
+      "pengguna": "khoirun nisa",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-09-08 16:56:04",
+      "tanggal_hari": "2026-09-08",
+      "pengguna": "Sumaryadi Riyan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-09-05 20:02:09",
+      "tanggal_hari": "2026-09-05",
+      "pengguna": "Gema Anugrah Ramadhan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-09-01 11:03:23",
+      "tanggal_hari": "2026-09-01",
+      "pengguna": "Windi Kurniawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-31 10:26:16",
+      "tanggal_hari": "2026-08-31",
+      "pengguna": "Ridha Ahmad",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-29 07:24:58",
+      "tanggal_hari": "2026-08-29",
+      "pengguna": "nia pongsendana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-28 00:30:00",
+      "tanggal_hari": "2026-08-28",
+      "pengguna": "Ari Irawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-27 14:12:22",
+      "tanggal_hari": "2026-08-27",
+      "pengguna": "Sus Manto",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-21 21:31:45",
+      "tanggal_hari": "2026-08-21",
+      "pengguna": "Semut Hitam",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-18 09:08:39",
+      "tanggal_hari": "2026-08-18",
+      "pengguna": "L5190 Epson",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-18 09:06:28",
+      "tanggal_hari": "2026-08-18",
+      "pengguna": "gede acung",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-16 09:34:17",
+      "tanggal_hari": "2026-08-16",
+      "pengguna": "David Anderson",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-08 18:48:20",
+      "tanggal_hari": "2026-08-08",
+      "pengguna": "jalu setyo",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-06 16:07:40",
+      "tanggal_hari": "2026-08-06",
+      "pengguna": "syarif hidayat",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-06 09:22:47",
+      "tanggal_hari": "2026-08-06",
+      "pengguna": "FEBY KURNIAWAN",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-08-05 11:41:09",
+      "tanggal_hari": "2026-08-05",
+      "pengguna": "Wahyu Candra Utama",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-30 14:45:16",
+      "tanggal_hari": "2026-07-30",
+      "pengguna": "Muhamad Nurcahyono",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-25 11:08:17",
+      "tanggal_hari": "2026-07-25",
+      "pengguna": "iksan tri saputra",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-24 23:58:16",
+      "tanggal_hari": "2026-07-24",
+      "pengguna": "Alfian Msatar",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-22 19:10:07",
+      "tanggal_hari": "2026-07-22",
+      "pengguna": "Harie Rahmat",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-22 19:05:19",
+      "tanggal_hari": "2026-07-22",
+      "pengguna": "tito Suanto",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-20 06:11:20",
+      "tanggal_hari": "2026-07-20",
+      "pengguna": "roother r",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-13 10:42:53",
+      "tanggal_hari": "2026-07-13",
+      "pengguna": "Rachmat Effendi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-10 11:53:06",
+      "tanggal_hari": "2026-07-10",
+      "pengguna": "zulfikar abel",
+      "rating": 4,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-09 13:12:41",
+      "tanggal_hari": "2026-07-09",
+      "pengguna": "Ace Lamb",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-09 04:35:49",
+      "tanggal_hari": "2026-07-09",
+      "pengguna": "Armien Tuntar",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-05 06:34:04",
+      "tanggal_hari": "2026-07-05",
+      "pengguna": "indah lestari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-07-01 08:10:14",
+      "tanggal_hari": "2026-07-01",
+      "pengguna": "Aris Setiawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-27 13:47:54",
+      "tanggal_hari": "2026-06-27",
+      "pengguna": "Alfadhi Fadhillah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-19 22:34:26",
+      "tanggal_hari": "2026-06-19",
+      "pengguna": "Co2_herlambang@yahoo.com Mandiri168",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-19 20:56:02",
+      "tanggal_hari": "2026-06-19",
+      "pengguna": "David Richard",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-18 11:00:03",
+      "tanggal_hari": "2026-06-18",
+      "pengguna": "Bunga putri",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-17 11:02:59",
+      "tanggal_hari": "2026-06-17",
+      "pengguna": "Asep Sobandi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-15 18:35:00",
+      "tanggal_hari": "2026-06-15",
+      "pengguna": "guest 1",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-11 19:57:56",
+      "tanggal_hari": "2026-06-11",
+      "pengguna": "Fiky Masrul",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-11 18:27:38",
+      "tanggal_hari": "2026-06-11",
+      "pengguna": "LABORATORIUM RS HGA",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-06-07 09:56:06",
+      "tanggal_hari": "2026-06-07",
+      "pengguna": "VIRGA GUMILAR",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-30 13:52:09",
+      "tanggal_hari": "2026-05-30",
+      "pengguna": "fida ra",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-27 23:09:31",
+      "tanggal_hari": "2026-05-27",
+      "pengguna": "Rahadian Rizky",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-25 16:04:46",
+      "tanggal_hari": "2026-05-25",
+      "pengguna": "THOAZ VENOM",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-21 12:52:23",
+      "tanggal_hari": "2026-05-21",
+      "pengguna": "Greenland",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-20 19:13:58",
+      "tanggal_hari": "2026-05-20",
+      "pengguna": "Rosita Agustin",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-19 18:19:43",
+      "tanggal_hari": "2026-05-19",
+      "pengguna": "Dodi Novianto",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-19 15:43:18",
+      "tanggal_hari": "2026-05-19",
+      "pengguna": "Marwan Akbar Daeng Suanna",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-15 12:05:55",
+      "tanggal_hari": "2026-05-15",
+      "pengguna": "andri diansyah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-14 14:29:27",
+      "tanggal_hari": "2026-05-14",
+      "pengguna": "Muhammad Sokirah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-12 08:15:05",
+      "tanggal_hari": "2026-05-12",
+      "pengguna": "Djavu",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-05-03 13:07:54",
+      "tanggal_hari": "2026-05-03",
+      "pengguna": "dermawan uda",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-29 14:27:38",
+      "tanggal_hari": "2026-04-29",
+      "pengguna": "Black Desert",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-27 18:43:22",
+      "tanggal_hari": "2026-04-27",
+      "pengguna": "Ina Bani",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-23 06:24:14",
+      "tanggal_hari": "2026-04-23",
+      "pengguna": "neozagga",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-20 12:33:08",
+      "tanggal_hari": "2026-04-20",
+      "pengguna": "Riannirawann",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-19 10:58:19",
+      "tanggal_hari": "2026-04-19",
+      "pengguna": "riana dewi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-17 22:37:08",
+      "tanggal_hari": "2026-04-17",
+      "pengguna": "Adith Wardana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-17 16:41:29",
+      "tanggal_hari": "2026-04-17",
+      "pengguna": "Erny Dhila",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-14 16:13:56",
+      "tanggal_hari": "2026-04-14",
+      "pengguna": "kasep pisan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-14 05:31:29",
+      "tanggal_hari": "2026-04-14",
+      "pengguna": "Tri Ari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-13 12:10:34",
+      "tanggal_hari": "2026-04-13",
+      "pengguna": "Muhamad amien fauzi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-12 19:43:21",
+      "tanggal_hari": "2026-04-12",
+      "pengguna": "Rifqi Arviandika",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-10 04:37:04",
+      "tanggal_hari": "2026-04-10",
+      "pengguna": "Septiyan Rachman",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-09 16:46:55",
+      "tanggal_hari": "2026-04-09",
+      "pengguna": "Rio Saputra",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-09 00:00:25",
+      "tanggal_hari": "2026-04-09",
+      "pengguna": "yogi trisna",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-07 22:45:46",
+      "tanggal_hari": "2026-04-07",
+      "pengguna": "Ucu Juhenah",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-04-02 11:28:49",
+      "tanggal_hari": "2026-04-02",
+      "pengguna": "adityo aw",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-31 13:50:47",
+      "tanggal_hari": "2026-03-31",
+      "pengguna": "mabad azhari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-27 07:58:08",
+      "tanggal_hari": "2026-03-27",
+      "pengguna": "Abdul Rosid",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-24 09:39:26",
+      "tanggal_hari": "2026-03-24",
+      "pengguna": "Akmal Riadi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-23 13:50:24",
+      "tanggal_hari": "2026-03-23",
+      "pengguna": "Luthfie Darmawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-21 06:19:12",
+      "tanggal_hari": "2026-03-21",
+      "pengguna": "Riki Robial Tahmi (RIki)",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-17 16:34:15",
+      "tanggal_hari": "2026-03-17",
+      "pengguna": "Peri Kecil",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-17 13:08:15",
+      "tanggal_hari": "2026-03-17",
+      "pengguna": "Eros Osw",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-15 19:18:57",
+      "tanggal_hari": "2026-03-15",
+      "pengguna": "Jahid Husen",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-15 01:11:48",
+      "tanggal_hari": "2026-03-15",
+      "pengguna": "Arisman Aris",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-12 10:45:25",
+      "tanggal_hari": "2026-03-12",
+      "pengguna": "Muhammad iskandar",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-12 07:11:52",
+      "tanggal_hari": "2026-03-12",
+      "pengguna": "Yogi Permana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-10 06:13:48",
+      "tanggal_hari": "2026-03-10",
+      "pengguna": "adi prasetyo",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-09 06:32:40",
+      "tanggal_hari": "2026-03-09",
+      "pengguna": "Yanuar Nugraha",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-08 08:39:48",
+      "tanggal_hari": "2026-03-08",
+      "pengguna": "Dika Prasetya",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-07 10:14:11",
+      "tanggal_hari": "2026-03-07",
+      "pengguna": "Sunaryo 99",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-05 10:45:16",
+      "tanggal_hari": "2026-03-05",
+      "pengguna": "Isnawan Hr",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-03 07:33:54",
+      "tanggal_hari": "2026-03-03",
+      "pengguna": "zhin seyjuro",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-02 18:37:07",
+      "tanggal_hari": "2026-03-02",
+      "pengguna": "Teguh s",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-02 17:57:16",
+      "tanggal_hari": "2026-03-02",
+      "pengguna": "Firman Endah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-02 14:43:56",
+      "tanggal_hari": "2026-03-02",
+      "pengguna": "andi reiga",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-02 07:54:06",
+      "tanggal_hari": "2026-03-02",
+      "pengguna": "Short Cover Ukulele .D",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-02 03:41:25",
+      "tanggal_hari": "2026-03-02",
+      "pengguna": "dr. Arul Qien",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-01 12:46:54",
+      "tanggal_hari": "2026-03-01",
+      "pengguna": "Faisal Vikri Azhari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-01 09:16:51",
+      "tanggal_hari": "2026-03-01",
+      "pengguna": "love jeju",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-01 01:54:54",
+      "tanggal_hari": "2026-03-01",
+      "pengguna": "Ferial Harris",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-01 01:35:29",
+      "tanggal_hari": "2026-03-01",
+      "pengguna": "deyus 01",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-27 05:45:17",
+      "tanggal_hari": "2026-02-27",
+      "pengguna": "Adrial Fernando",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-27 04:00:35",
+      "tanggal_hari": "2026-02-27",
+      "pengguna": "Sity Sundusia",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-27 01:20:48",
+      "tanggal_hari": "2026-02-27",
+      "pengguna": "Ferdiansyah Jaya Kusuma",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-25 11:30:08",
+      "tanggal_hari": "2026-02-25",
+      "pengguna": "Ijan Rapsanjani",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-25 09:10:51",
+      "tanggal_hari": "2026-02-25",
+      "pengguna": "Faldy aulia",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-23 13:13:03",
+      "tanggal_hari": "2026-02-23",
+      "pengguna": "Andisoe Pandi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-23 05:13:16",
+      "tanggal_hari": "2026-02-23",
+      "pengguna": "amrullah Ajjah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-22 11:21:35",
+      "tanggal_hari": "2026-02-22",
+      "pengguna": "Amir Nakhrowi",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-21 09:46:13",
+      "tanggal_hari": "2026-02-21",
+      "pengguna": "ZAPIN",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-20 15:03:51",
+      "tanggal_hari": "2026-02-20",
+      "pengguna": "M Sakria",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-19 13:56:25",
+      "tanggal_hari": "2026-02-19",
+      "pengguna": "Raihan Anggraini",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-18 08:54:16",
+      "tanggal_hari": "2026-02-18",
+      "pengguna": "Deni Gawe",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-18 05:47:37",
+      "tanggal_hari": "2026-02-18",
+      "pengguna": "marthin dahlin",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-17 16:39:57",
+      "tanggal_hari": "2026-02-17",
+      "pengguna": "Astoro Ardi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-16 17:42:15",
+      "tanggal_hari": "2026-02-16",
+      "pengguna": "Muhammad Nasruddin",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-16 13:06:49",
+      "tanggal_hari": "2026-02-16",
+      "pengguna": "Fazrin Aulia",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-15 14:55:36",
+      "tanggal_hari": "2026-02-15",
+      "pengguna": "Iwan fuu",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-14 09:47:44",
+      "tanggal_hari": "2026-02-14",
+      "pengguna": "Irfandi Adiatama",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-13 15:22:44",
+      "tanggal_hari": "2026-02-13",
+      "pengguna": "Arya Yoga Pratama (Pengs)",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-12 23:06:17",
+      "tanggal_hari": "2026-02-12",
+      "pengguna": "Muhammad Benny Setyo Nugroho",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-12 18:24:27",
+      "tanggal_hari": "2026-02-12",
+      "pengguna": "Adin Hasan",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-12 14:37:16",
+      "tanggal_hari": "2026-02-12",
+      "pengguna": "M yopan Yopan",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-12 05:13:45",
+      "tanggal_hari": "2026-02-12",
+      "pengguna": "Deni Sulaeman",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-11 12:42:39",
+      "tanggal_hari": "2026-02-11",
+      "pengguna": "Christine Oktaviane",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-11 08:55:30",
+      "tanggal_hari": "2026-02-11",
+      "pengguna": "Manda Hariansyah Parsaulian Simangunsong",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 12:26:18",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Surya Surya",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 10:58:54",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "AN Riyadi",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 10:12:34",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Taufiq Rahman",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 09:22:07",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Gilang Yudhistira",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 09:18:15",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Krisna Ardityana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 09:11:10",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Eka Suryadi",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 08:43:06",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "aditya andy",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 07:15:36",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "ahmad fitriadi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 07:05:08",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Kevin Yudha Prastowo",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 06:54:23",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Muhammad Ali",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 05:29:10",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "rifky cell",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-09 11:00:32",
+      "tanggal_hari": "2026-02-09",
+      "pengguna": "Ria Adellia Anwari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-09 10:49:03",
+      "tanggal_hari": "2026-02-09",
+      "pengguna": "Ahmad Muttaqim",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-09 06:34:30",
+      "tanggal_hari": "2026-02-09",
+      "pengguna": "Syifa Afiqah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-08 10:32:13",
+      "tanggal_hari": "2026-02-08",
+      "pengguna": "Alief Fadhillah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-05 20:53:49",
+      "tanggal_hari": "2026-02-05",
+      "pengguna": "Afia Mulyaningsih",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-05 13:53:41",
+      "tanggal_hari": "2026-02-05",
+      "pengguna": "Illyas Wahid Hasyim",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-04 18:44:05",
+      "tanggal_hari": "2026-02-04",
+      "pengguna": "My Diary",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-04 15:09:48",
+      "tanggal_hari": "2026-02-04",
+      "pengguna": "Dewi Lestari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-03 17:36:19",
+      "tanggal_hari": "2026-02-03",
+      "pengguna": "nastity Tie",
+      "rating": 4,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-02 06:59:51",
+      "tanggal_hari": "2026-02-02",
+      "pengguna": "Repu Bug",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-01 18:19:01",
+      "tanggal_hari": "2026-02-01",
+      "pengguna": "Mochamad oga hidayat",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-30 10:14:40",
+      "tanggal_hari": "2026-01-30",
+      "pengguna": "Faridhul Ikhsan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-29 13:54:13",
+      "tanggal_hari": "2026-01-29",
+      "pengguna": "Anonymous Game",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-29 05:20:13",
+      "tanggal_hari": "2026-01-29",
+      "pengguna": "Rahmat Hidayat",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-28 21:20:37",
+      "tanggal_hari": "2026-01-28",
+      "pengguna": "Risky Dwi Nugroho",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-27 16:49:51",
+      "tanggal_hari": "2026-01-27",
+      "pengguna": "Jafar Shodiq",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-27 08:48:11",
+      "tanggal_hari": "2026-01-27",
+      "pengguna": "yaya sutara",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-27 00:38:17",
+      "tanggal_hari": "2026-01-27",
+      "pengguna": "Data.Unggul Waisantoro",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-26 09:15:28",
+      "tanggal_hari": "2026-01-26",
+      "pengguna": "Bayu Samudra",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-25 11:50:03",
+      "tanggal_hari": "2026-01-25",
+      "pengguna": "L",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-24 18:37:35",
+      "tanggal_hari": "2026-01-24",
+      "pengguna": "Daeng Tata",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-24 11:46:41",
+      "tanggal_hari": "2026-01-24",
+      "pengguna": "Didi Ruswandi",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-24 09:35:12",
+      "tanggal_hari": "2026-01-24",
+      "pengguna": "Elan Sofia",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 21:14:08",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Aditya Indra",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 20:40:19",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Imanna Prasetya",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 19:24:51",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "wAwAn",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 18:56:00",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Budi Ningsih",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 18:35:43",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Fajar Sidikz",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 18:34:32",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Deni Triyansyah",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 16:43:50",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "muhammad yoga",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 16:42:49",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Mulyanto ws",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 16:36:37",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Buya Azzam Abid",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 14:05:16",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "andriyansyah zx",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 13:48:53",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Fadhel Muhammad Luthfi",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 09:50:28",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Auladhi Rachman",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 09:16:58",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Anggi Laksana",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 09:07:30",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "sukas wadi",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 07:12:20",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Yuyun Yuningsih",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-22 15:54:35",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "Aprillia Eka Sari",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-22 13:13:04",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "Zuria Arie",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-22 13:03:41",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "seno wijaksono",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-22 11:36:02",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "Nugraha Youniro",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-22 07:15:29",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "Rifaldi Fahriansyah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 18:58:25",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "Dinan nazar",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 13:31:50",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "Femi Erizha",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 13:18:55",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "mufti ghofur",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 10:09:55",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "Moch Elco",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 10:09:48",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "Daryan Putra",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 09:59:53",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "Shofa safa atus sakila",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 09:38:12",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "Rizqi F",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-20 17:49:18",
+      "tanggal_hari": "2026-01-20",
+      "pengguna": "Musabiq Habibie",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-20 10:43:58",
+      "tanggal_hari": "2026-01-20",
+      "pengguna": "Stephen J",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-19 18:54:54",
+      "tanggal_hari": "2026-01-19",
+      "pengguna": "Addy Sumpeno",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-17 19:08:24",
+      "tanggal_hari": "2026-01-17",
+      "pengguna": "OT",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-17 14:44:26",
+      "tanggal_hari": "2026-01-17",
+      "pengguna": "Suhita Pinayang",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-16 15:38:39",
+      "tanggal_hari": "2026-01-16",
+      "pengguna": "Indri Agustina",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-16 11:56:45",
+      "tanggal_hari": "2026-01-16",
+      "pengguna": "Desi Novi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-16 10:59:56",
+      "tanggal_hari": "2026-01-16",
+      "pengguna": "Dianaa",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-16 10:13:49",
+      "tanggal_hari": "2026-01-16",
+      "pengguna": "Mohamad Ilyas",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-16 04:54:39",
+      "tanggal_hari": "2026-01-16",
+      "pengguna": "Nunik Endang Sulistiowati",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-15 22:58:20",
+      "tanggal_hari": "2026-01-15",
+      "pengguna": "Leo Supriyanto",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-15 22:13:08",
+      "tanggal_hari": "2026-01-15",
+      "pengguna": "Linda Damayanti",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-15 15:04:16",
+      "tanggal_hari": "2026-01-15",
+      "pengguna": "Fajar Abdillah",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 23:13:37",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "4741 Channel",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 17:55:40",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "Agus Asarry",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 15:40:36",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "Ridwan Santoso",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 14:11:48",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "Permana Brian",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 13:38:31",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "Vivit Suntiya",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 11:23:30",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "piat supri",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 09:59:31",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "Agung Pramono",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-13 18:16:01",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "Endah Yuliastuti",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-13 10:20:17",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "Ihsan M",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-13 08:44:22",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "Aldy Ajisaka",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-13 07:37:40",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "Andika Pratama",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-12 21:25:05",
+      "tanggal_hari": "2026-01-12",
+      "pengguna": "Dini Puspitasari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-12 20:46:39",
+      "tanggal_hari": "2026-01-12",
+      "pengguna": "eko akhmad",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-12 18:23:28",
+      "tanggal_hari": "2026-01-12",
+      "pengguna": "Muhamad Juhani",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-12 10:20:38",
+      "tanggal_hari": "2026-01-12",
+      "pengguna": "Chikmah Mariana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-11 23:46:17",
+      "tanggal_hari": "2026-01-11",
+      "pengguna": "alfathan canary BF",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-11 16:18:36",
+      "tanggal_hari": "2026-01-11",
+      "pengguna": "Restu Ismawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-11 12:20:16",
+      "tanggal_hari": "2026-01-11",
+      "pengguna": "Khansa Ramadhinta",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-10 20:17:41",
+      "tanggal_hari": "2026-01-10",
+      "pengguna": "Handoko Dyan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-10 18:16:54",
+      "tanggal_hari": "2026-01-10",
+      "pengguna": "Gede Juniartana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-10 17:32:57",
+      "tanggal_hari": "2026-01-10",
+      "pengguna": "Donny F Hermawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-10 13:42:23",
+      "tanggal_hari": "2026-01-10",
+      "pengguna": "Agung Narno",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-10 11:50:23",
+      "tanggal_hari": "2026-01-10",
+      "pengguna": "Rahmat Daud Budiman",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 19:23:10",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "Teddy Kuswara",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 12:14:19",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "madan 81",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 09:03:18",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "nun0 se7en",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 06:42:52",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "Dian Hamdy",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-07 20:16:33",
+      "tanggal_hari": "2026-01-07",
+      "pengguna": "Azizul Umam",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-07 17:00:12",
+      "tanggal_hari": "2026-01-07",
+      "pengguna": "arianto makassar",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-07 06:06:51",
+      "tanggal_hari": "2026-01-07",
+      "pengguna": "lenovo laptop",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 21:35:55",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "buat androz",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 16:45:51",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Agustinus Ekensianus Parung",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 16:06:22",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Albert Iman Tawakal",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 10:54:32",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Aprilia Indah Saraswanti",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 10:27:40",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Mandor Kemet",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 10:21:09",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Wira Marga",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 07:52:27",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Adnan Khairi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 07:29:37",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Duo SheNa",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 19:01:11",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Puji Ramadhan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 17:33:01",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Rahman Hidayat",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 11:53:56",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Eko Ariyanto (Masbro)",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 11:18:35",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Farid Firmansyah",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 10:31:11",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "re rinto",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 06:28:22",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Yusup Bunabirawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-04 09:24:33",
+      "tanggal_hari": "2026-01-04",
+      "pengguna": "Santosa Pambudi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-03 13:01:46",
+      "tanggal_hari": "2026-01-03",
+      "pengguna": "Nurman Sasongko",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-03 12:21:23",
+      "tanggal_hari": "2026-01-03",
+      "pengguna": "Tomo Genzy",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-03 09:56:31",
+      "tanggal_hari": "2026-01-03",
+      "pengguna": "Misrani Rani",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-03 02:33:48",
+      "tanggal_hari": "2026-01-03",
+      "pengguna": "ABLx",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-02 09:54:30",
+      "tanggal_hari": "2026-01-02",
+      "pengguna": "giyats Alvin hadiyin",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-02 09:35:13",
+      "tanggal_hari": "2026-01-02",
+      "pengguna": "Roby Gandi",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-02 09:13:36",
+      "tanggal_hari": "2026-01-02",
+      "pengguna": "Rina Trisuci",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-02 08:21:01",
+      "tanggal_hari": "2026-01-02",
+      "pengguna": "Agus Sudrajat",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-30 11:47:03",
+      "tanggal_hari": "2025-12-30",
+      "pengguna": "Maghfira Izani",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-29 10:36:37",
+      "tanggal_hari": "2025-12-29",
+      "pengguna": "Diandra Agha",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-26 16:25:46",
+      "tanggal_hari": "2025-12-26",
+      "pengguna": "Raden Review11",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-23 21:01:08",
+      "tanggal_hari": "2025-12-23",
+      "pengguna": "MUHAJIR MJB",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-23 10:37:28",
+      "tanggal_hari": "2025-12-23",
+      "pengguna": "YOEL NAVARO",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-22 22:06:35",
+      "tanggal_hari": "2025-12-22",
+      "pengguna": "Rustam Aji Wibowo",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-07 09:21:23",
+      "tanggal_hari": "2025-12-07",
+      "pengguna": "Ruang Baca Ags",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-02 20:16:30",
+      "tanggal_hari": "2025-12-02",
+      "pengguna": "ALES SANRO SOTARDODO Panjaitan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-27 12:33:01",
+      "tanggal_hari": "2025-11-27",
+      "pengguna": "Ignatius Ivan Lumen",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-21 16:32:50",
+      "tanggal_hari": "2025-11-21",
+      "pengguna": "yuliono Otb",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-17 14:12:40",
+      "tanggal_hari": "2025-11-17",
+      "pengguna": "Anggi Permana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-17 04:39:09",
+      "tanggal_hari": "2025-11-17",
+      "pengguna": "Irma Rosiana",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-16 17:43:42",
+      "tanggal_hari": "2025-11-16",
+      "pengguna": "Gilang Ginanjar",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-11 16:51:41",
+      "tanggal_hari": "2025-11-11",
+      "pengguna": "SUDARSONO",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-05 07:31:11",
+      "tanggal_hari": "2025-11-05",
+      "pengguna": "Usman Setyawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-01 07:27:15",
+      "tanggal_hari": "2025-11-01",
+      "pengguna": "Bayu Kurniawan (Bayu)",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-10-28 13:54:05",
+      "tanggal_hari": "2025-10-28",
+      "pengguna": "Mugi yono",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-10-23 21:36:19",
+      "tanggal_hari": "2025-10-23",
+      "pengguna": "ochit punk",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-10-08 16:44:55",
+      "tanggal_hari": "2025-10-08",
+      "pengguna": "juwita asmaul khusna",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-10-02 23:48:50",
+      "tanggal_hari": "2025-10-02",
+      "pengguna": "Ahmad Paudji H.S",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-10-01 09:50:54",
+      "tanggal_hari": "2025-10-01",
+      "pengguna": "saep one",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-30 05:05:25",
+      "tanggal_hari": "2025-09-30",
+      "pengguna": "Mutiara Fahmi",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-28 17:11:11",
+      "tanggal_hari": "2025-09-28",
+      "pengguna": "Ricky Ramdani",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-21 20:38:43",
+      "tanggal_hari": "2025-09-21",
+      "pengguna": "Sandy Doank",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-15 19:03:05",
+      "tanggal_hari": "2025-09-15",
+      "pengguna": "budiman st",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-13 22:22:32",
+      "tanggal_hari": "2025-09-13",
+      "pengguna": "Riki Hosada",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-11 15:30:34",
+      "tanggal_hari": "2025-09-11",
+      "pengguna": "M. Fajrul Falah",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-11 10:01:52",
+      "tanggal_hari": "2025-09-11",
+      "pengguna": "Kelvin Kusdarmayla",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-11 06:53:46",
+      "tanggal_hari": "2025-09-11",
+      "pengguna": "Panca adi",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-11 06:18:12",
+      "tanggal_hari": "2025-09-11",
+      "pengguna": "Sylla Ulla",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-10 07:57:31",
+      "tanggal_hari": "2025-09-10",
+      "pengguna": "Andreas Pratama",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-09 05:31:02",
+      "tanggal_hari": "2025-09-09",
+      "pengguna": "Muhammad Sidiq",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-08 15:14:27",
+      "tanggal_hari": "2025-09-08",
+      "pengguna": "risalatul munawaroh",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-08 13:21:14",
+      "tanggal_hari": "2025-09-08",
+      "pengguna": "richard satrio",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-07 10:38:36",
+      "tanggal_hari": "2025-09-07",
+      "pengguna": "Agung Setiawan",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-05 21:06:13",
+      "tanggal_hari": "2025-09-05",
+      "pengguna": "Humam Mustafa",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-04 11:06:45",
+      "tanggal_hari": "2025-09-04",
+      "pengguna": "YUDHISTIRA PRIYO A",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-04 10:59:14",
+      "tanggal_hari": "2025-09-04",
+      "pengguna": "Mizan ZA",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-04 10:55:31",
+      "tanggal_hari": "2025-09-04",
+      "pengguna": "muhammad eko priyatna",
+      "rating": 4,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-04 10:54:39",
+      "tanggal_hari": "2025-09-04",
+      "pengguna": "Suhud Arianto",
+      "rating": 4,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-04 10:34:26",
+      "tanggal_hari": "2025-09-04",
+      "pengguna": "yakub java",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-23 08:52:21",
+      "tanggal_hari": "2025-08-23",
+      "pengguna": "Bowo Setyawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-19 17:28:49",
+      "tanggal_hari": "2025-08-19",
+      "pengguna": "Irfandi Kallo",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-11 11:21:54",
+      "tanggal_hari": "2025-08-11",
+      "pengguna": "eza sekar",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-08 15:45:31",
+      "tanggal_hari": "2025-08-08",
+      "pengguna": "Pyuliastuti12",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-08 15:44:31",
+      "tanggal_hari": "2025-08-08",
+      "pengguna": "tiara silmikafah",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-08 15:43:50",
+      "tanggal_hari": "2025-08-08",
+      "pengguna": "Syarifuddin Uddin",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-08 15:37:12",
+      "tanggal_hari": "2025-08-08",
+      "pengguna": "dito ludfiabri",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-08 13:34:46",
+      "tanggal_hari": "2025-08-08",
+      "pengguna": "Fadil Alif",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-08 10:44:46",
+      "tanggal_hari": "2025-08-08",
+      "pengguna": "Pawestri Widya",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-07 13:26:42",
+      "tanggal_hari": "2025-08-07",
+      "pengguna": "Faisal Amin (FaisFaiz)",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-06 11:41:17",
+      "tanggal_hari": "2025-08-06",
+      "pengguna": "Rahmat",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-08-04 09:24:24",
+      "tanggal_hari": "2025-08-04",
+      "pengguna": "Rumaropen2825",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-07-16 07:32:52",
+      "tanggal_hari": "2025-07-16",
+      "pengguna": "M. Amarullah",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-07-15 08:39:09",
+      "tanggal_hari": "2025-07-15",
+      "pengguna": "Roni Wijayanto",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-07-14 19:50:38",
+      "tanggal_hari": "2025-07-14",
+      "pengguna": "Abd Rauf",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-07-14 13:15:19",
+      "tanggal_hari": "2025-07-14",
+      "pengguna": "Adi Handoyo",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-07-01 10:14:28",
+      "tanggal_hari": "2025-07-01",
+      "pengguna": "Nicola Berti",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-24 15:01:23",
+      "tanggal_hari": "2025-06-24",
+      "pengguna": "Harry Hartawan",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-21 13:25:20",
+      "tanggal_hari": "2025-06-21",
+      "pengguna": "AZIZ ZEINS",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-11 17:46:57",
+      "tanggal_hari": "2025-06-11",
+      "pengguna": "puji astuti",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-11 17:29:07",
+      "tanggal_hari": "2025-06-11",
+      "pengguna": "Rizka Psi",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-11 17:03:14",
+      "tanggal_hari": "2025-06-11",
+      "pengguna": "Nadia Fathia",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-11 17:01:13",
+      "tanggal_hari": "2025-06-11",
+      "pengguna": "Muhamad Zihad",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-04 15:04:02",
+      "tanggal_hari": "2025-06-04",
+      "pengguna": "Ryan Septian",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-02 15:43:49",
+      "tanggal_hari": "2025-06-02",
+      "pengguna": "Risca Setiawan",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-02 11:20:58",
+      "tanggal_hari": "2025-06-02",
+      "pengguna": "Yusup Rismunawar",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-28 10:32:54",
+      "tanggal_hari": "2025-05-28",
+      "pengguna": "Qwerty Qanza",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-24 17:26:43",
+      "tanggal_hari": "2025-05-24",
+      "pengguna": "andi ahmad ikbal",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-24 07:42:11",
+      "tanggal_hari": "2025-05-24",
+      "pengguna": "Soge Ab",
+      "rating": 3,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-21 11:34:58",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "Rahmad Marketing",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-21 10:47:00",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "Dayatullah Datull",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-21 10:26:34",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "Sabrina Utami",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-21 10:24:34",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "Dila Audia Monica",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-21 10:12:18",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "Yessi",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 11:08:29",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "Putri Eva Sarumpaet",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-15 20:13:48",
+      "tanggal_hari": "2025-05-15",
+      "pengguna": "Akhmad Yanuar",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-09 11:40:05",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "rifki alifianto",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-09 10:21:34",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "Dwi Halilintar",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-09 09:26:18",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "I Putu Panji Maulana",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 17:00:35",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Meyda Mp",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 15:00:22",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "vivi syofiah",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 11:21:01",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Wilman Herdiansyah",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 10:48:18",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "rafikhul rizza",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 10:12:04",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Nomor axis amalia",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 10:00:16",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Livia Marantika",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 09:58:30",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Wahyu Adam",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 09:43:06",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "jamilah apriani",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 07:08:06",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Doni Aji Nugroho",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-04-23 15:12:02",
+      "tanggal_hari": "2025-04-23",
+      "pengguna": "Ghozy",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-04-23 12:24:24",
+      "tanggal_hari": "2025-04-23",
+      "pengguna": "Raja Data",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-04-22 17:51:34",
+      "tanggal_hari": "2025-04-22",
+      "pengguna": "Leo Nard",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-27 12:33:56",
+      "tanggal_hari": "2025-03-27",
+      "pengguna": "Richi Wijaya",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-20 06:56:46",
+      "tanggal_hari": "2025-03-20",
+      "pengguna": "Willibrodus Kila Sare",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-18 11:09:17",
+      "tanggal_hari": "2025-03-18",
+      "pengguna": "Penavia 93",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-12 09:56:00",
+      "tanggal_hari": "2025-03-12",
+      "pengguna": "Fauz Pratama",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-11 13:52:44",
+      "tanggal_hari": "2025-03-11",
+      "pengguna": "citra adinda",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-05 10:05:50",
+      "tanggal_hari": "2025-03-05",
+      "pengguna": "Agha Chila",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-02-21 19:12:24",
+      "tanggal_hari": "2025-02-21",
+      "pengguna": "Saing Saing",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-02-02 16:27:14",
+      "tanggal_hari": "2025-02-02",
+      "pengguna": "Dany Ariwibowo Ariwibowo",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-01-15 12:15:08",
+      "tanggal_hari": "2025-01-15",
+      "pengguna": "Eko 02",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-01-15 12:00:51",
+      "tanggal_hari": "2025-01-15",
+      "pengguna": "Linggo Go",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-11-21 08:33:38",
+      "tanggal_hari": "2024-11-21",
+      "pengguna": "iyas sirens",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-11-06 14:51:12",
+      "tanggal_hari": "2024-11-06",
+      "pengguna": "Fitran Dian",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-10-26 22:20:09",
+      "tanggal_hari": "2024-10-26",
+      "pengguna": "Aninda eka",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-10-19 16:05:42",
+      "tanggal_hari": "2024-10-19",
+      "pengguna": "Puji Humairoh",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-10-18 12:00:48",
+      "tanggal_hari": "2024-10-18",
+      "pengguna": "Lystia Tri Utami",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-09-02 19:06:23",
+      "tanggal_hari": "2024-09-02",
+      "pengguna": "M Galih Setyawan",
+      "rating": 2,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-08 18:48:31",
+      "tanggal_hari": "2024-08-08",
+      "pengguna": "Riyanti Maulya",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-08 13:17:10",
+      "tanggal_hari": "2024-08-08",
+      "pengguna": "Junaidi Tamsa",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-08 12:10:27",
+      "tanggal_hari": "2024-08-08",
+      "pengguna": "Ade Angga Saputra",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-08 11:39:54",
+      "tanggal_hari": "2024-08-08",
+      "pengguna": "Fariz Syafiruddin",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-07 18:35:08",
+      "tanggal_hari": "2024-08-07",
+      "pengguna": "Jajang Nurmansyah",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-07 14:55:43",
+      "tanggal_hari": "2024-08-07",
+      "pengguna": "iwan setiawan",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-07 12:47:25",
+      "tanggal_hari": "2024-08-07",
+      "pengguna": "Lentera AS",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-07 10:51:41",
+      "tanggal_hari": "2024-08-07",
+      "pengguna": "eko zulianto",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-07 10:46:59",
+      "tanggal_hari": "2024-08-07",
+      "pengguna": "Amelia Novia",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-07 10:46:21",
+      "tanggal_hari": "2024-08-07",
+      "pengguna": "Sara Sonnya Ayutthaya",
+      "rating": 5,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    }
+  ]
+}
