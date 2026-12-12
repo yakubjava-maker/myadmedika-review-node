@@ -8,7 +8,18 @@ const { Pool } = pg;
 
 const PLAYSTORE_ID = 'com.admedika.v2admedika';
 const APPSTORE_ID = '6514323072';
-const KEYWORDS_IT = ['kendala aplikasi', 'login', 'otp', 'registrasi', 'akun', 'email','muter','mobile','bugs','bug'];
+const KEYWORDS_IT = [
+  'kendala aplikasi',
+  'login',
+  'otp',
+  'registrasi',
+  'akun',
+  'email',
+  'muter',
+  'mobile',
+  'bugs',
+  'bug',
+];
 
 function kategorikanUlasan(teks) {
   if (!teks || typeof teks !== 'string') return 'NON IT';
@@ -80,56 +91,6 @@ function gabungkanUlasanAppStore(judul, isi) {
   return cleanIsi || cleanJudul;
 }
 
-// async function ambilAppStore(maxPage = 10) {
-//   const hasil = [];
-//   const platform = 'iOS (App Store)';
-
-//   for (let page = 1; page <= maxPage; page++) {
-//     const url = `https://itunes.apple.com/id/rss/customerreviews/page=${page}/id=${APPSTORE_ID}/sortBy=mostRecent/json`;
-//     try {
-//       const resp = await fetch(url, {
-//         headers: {
-//           'User-Agent': 'Mozilla/5.0 (compatible; MyAdMedikaReviewSync/1.0)',
-//           Accept: 'application/json',
-//         },
-//       });
-//       if (!resp.ok) {
-//         console.warn(`App Store page ${page} status HTTP: ${resp.status}`);
-//         break;
-//       }
-
-//       const json = await resp.json();
-//       const entries = json?.feed?.entry;
-//       if (!Array.isArray(entries)) break;
-
-//       const reviewsOnly = entries.filter((e) => e && typeof e === 'object' && e['im:rating']);
-//       if (reviewsOnly.length === 0) break;
-
-//       for (const item of reviewsOnly) {
-//         const tanggal = new Date(item.updated?.label || Date.now());
-//         const pengguna = item.author?.name?.label || 'Anonim';
-//         const ulasan = gabungkanUlasanAppStore(item.title?.label, item.content?.label);
-//         const rating = Number(item['im:rating']?.label) || 0;
-
-//         hasil.push({
-//           review_key: buatKey(platform, tanggal.toISOString(), pengguna, ulasan),
-//           tanggal: tanggal.toISOString(),
-//           pengguna,
-//           rating,
-//           ulasan,
-//           platform,
-//           kategori: kategorikanUlasan(ulasan),
-//         });
-//       }
-//     } catch (err) {
-//       console.warn(`App Store page ${page} error: ${err.message}`);
-//       break;
-//     }
-//   }
-
-//   console.log(`Jumlah ulasan mentah App Store: ${hasil.length}`);
-//   return hasil;
-// }
 async function ambilAppStore(maxPage = 5) {
   const hasil = [];
   const platform = 'iOS (App Store)';
@@ -187,6 +148,114 @@ async function ambilAppStore(maxPage = 5) {
   return hasil;
 }
 
+async function ambilRingkasanRating() {
+  let androidSummary = { total_ratings: 0, avg_rating: 0 };
+  let iosSummary = { total_ratings: 0, avg_rating: 0 };
+
+  try {
+    const info = await gplay.app({
+      appId: PLAYSTORE_ID,
+      lang: 'id',
+      country: 'id',
+    });
+    androidSummary = {
+      total_ratings: Number(info?.ratings ?? info?.reviews ?? 0) || 0,
+      avg_rating: Number(info?.score ?? 0) || 0,
+    };
+  } catch (err) {
+    console.warn('Gagal mengambil ringkasan rating Play Store:', err.message);
+  }
+
+  try {
+    const resp = await fetch(`https://itunes.apple.com/id/lookup?id=${APPSTORE_ID}`, {
+      headers: { 'User-Agent': 'Mozilla/5.0' },
+    });
+    if (resp.ok) {
+      const data = await resp.json();
+      const app = data?.results?.[0];
+      if (app) {
+        iosSummary = {
+          total_ratings: Number(app.userRatingCount ?? 0) || 0,
+          avg_rating: Number(app.averageUserRating ?? 0) || 0,
+        };
+      }
+    }
+  } catch (err) {
+    console.warn('Gagal mengambil ringkasan rating App Store:', err.message);
+  }
+
+  const totalRatings = androidSummary.total_ratings + iosSummary.total_ratings;
+  const weightedAvg = totalRatings
+    ? ((androidSummary.avg_rating * androidSummary.total_ratings) +
+        (iosSummary.avg_rating * iosSummary.total_ratings)) / totalRatings
+    : 0;
+
+  return {
+    android: androidSummary,
+    ios: iosSummary,
+    total_ratings: totalRatings,
+    avg_rating: Number(weightedAvg.toFixed(2)),
+  };
+}
+
+async function simpanDanAmbilRatingsSummary(db, ratingsSummary) {
+  const entries = [
+    {
+      platform: 'Android (Play Store)',
+      total_ratings: Number(ratingsSummary?.android?.total_ratings) || 0,
+      avg_rating: Number(ratingsSummary?.android?.avg_rating) || 0,
+    },
+    {
+      platform: 'iOS (App Store)',
+      total_ratings: Number(ratingsSummary?.ios?.total_ratings) || 0,
+      avg_rating: Number(ratingsSummary?.ios?.avg_rating) || 0,
+    },
+  ];
+
+  const upsertSql = `
+    INSERT INTO app_rating_summary (platform, total_ratings, avg_rating, updated_at)
+    VALUES ($1, $2, $3, NOW())
+    ON CONFLICT (platform) DO UPDATE SET
+      total_ratings = EXCLUDED.total_ratings,
+      avg_rating = EXCLUDED.avg_rating,
+      updated_at = NOW();
+  `;
+
+  for (const row of entries) {
+    await db.query(upsertSql, [row.platform, row.total_ratings, row.avg_rating]);
+  }
+
+  const res = await db.query(`
+    SELECT platform, total_ratings, avg_rating
+    FROM app_rating_summary
+  `);
+
+  let android = { total_ratings: 0, avg_rating: 0 };
+  let ios = { total_ratings: 0, avg_rating: 0 };
+
+  for (const r of res.rows) {
+    const total = Number(r.total_ratings) || 0;
+    const avg = Number(r.avg_rating) || 0;
+    if (r.platform === 'Android (Play Store)') {
+      android = { total_ratings: total, avg_rating: avg };
+    } else if (r.platform === 'iOS (App Store)') {
+      ios = { total_ratings: total, avg_rating: avg };
+    }
+  }
+
+  const totalRatings = android.total_ratings + ios.total_ratings;
+  const weightedAvg = totalRatings
+    ? ((android.avg_rating * android.total_ratings) + (ios.avg_rating * ios.total_ratings)) / totalRatings
+    : 0;
+
+  return {
+    android,
+    ios,
+    total_ratings: totalRatings,
+    avg_rating: Number(weightedAvg.toFixed(2)),
+  };
+}
+
 async function main() {
   const pool = new Pool({
     connectionString: process.env.DATABASE_URL,
@@ -233,6 +302,9 @@ async function main() {
       LIMIT 5000
     `);
 
+    const rawRatings = await ambilRingkasanRating();
+    const ratingsSummary = await simpanDanAmbilRatingsSummary(pool, rawRatings);
+
     await fs.mkdir('docs', { recursive: true });
     await fs.writeFile(
       'docs/data.json',
@@ -240,6 +312,7 @@ async function main() {
         {
           updated_at: new Date().toLocaleString('id-ID', { timeZone: 'Asia/Jakarta' }) + ' WIB',
           total: rows.length,
+          ratings_summary: ratingsSummary,
           rows,
         },
         null,

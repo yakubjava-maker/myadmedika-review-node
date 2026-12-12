@@ -1,6 +1,18 @@
 {
-  "updated_at": "12/12/2026, 15.37.02 WIB",
-  "total": 434,
+  "updated_at": "12/12/2026, 17.47.13 WIB",
+  "total": 584,
+  "ratings_summary": {
+    "android": {
+      "total_ratings": 852,
+      "avg_rating": 2.33
+    },
+    "ios": {
+      "total_ratings": 353,
+      "avg_rating": 2.06
+    },
+    "total_ratings": 1205,
+    "avg_rating": 2.25
+  },
   "rows": [
     {
       "tanggal_wib": "2026-12-10 14:36:32",
@@ -1236,6 +1248,15 @@
       "kategori": "IT"
     },
     {
+      "tanggal_wib": "2026-04-03 10:32:25",
+      "tanggal_hari": "2026-04-03",
+      "pengguna": "Thriologi",
+      "rating": 1,
+      "ulasan": "Gak bisa login, OTP gak terkirim — Gagal login terus, ketika mau ganti PIN pun OTP gak kekirim-kirim.\n\nIt’s a very butut application",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-04-02 11:28:49",
       "tanggal_hari": "2026-04-02",
       "pengguna": "adityo aw",
@@ -1254,6 +1275,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-03-27 17:37:34",
+      "tanggal_hari": "2026-03-27",
+      "pengguna": "User250699",
+      "rating": 1,
+      "ulasan": "Aplikasi downgrade — Apasih kok jdi gabisa login otp ga kekirim2? Aneh",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-03-27 07:58:08",
       "tanggal_hari": "2026-03-27",
       "pengguna": "Abdul Rosid",
@@ -1263,6 +1293,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-03-26 14:22:51",
+      "tanggal_hari": "2026-03-26",
+      "pengguna": "Zaza13.",
+      "rating": 1,
+      "ulasan": "Aplikasi tidak bekerja — Tidak bisa login sama sekali karena OTP tidak dikirimkan baik melalui email atau wa.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-03-24 09:39:26",
       "tanggal_hari": "2026-03-24",
       "pengguna": "Akmal Riadi",
@@ -1270,6 +1309,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-23 23:28:21",
+      "tanggal_hari": "2026-03-23",
+      "pengguna": "GinniLemon",
+      "rating": 1,
+      "ulasan": "A downgrade from the previous app — Downgrade dari previous aplikasi admedika. Harus login ulang dan data tidak tersimpan. Mau buka button “plan and benefit” juga tidak bisa. Tidak selengkap aplikasi pendahulunya. Sangat disayangkan kalau upgrade ini malah terasa downgrade.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-03-23 13:50:24",
@@ -1308,6 +1356,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-03-16 13:40:53",
+      "tanggal_hari": "2026-03-16",
+      "pengguna": "Johan Kemal Ander",
+      "rating": 1,
+      "ulasan": "Aplikasi tidak berguna — Didalamnya tidak lengkap, ingin klaim tidak bisa, cek benefit ga bisa. Ini perusahan niat ga sih? Asuransi terburuk yang pernah saya gunakan. Pikir balik deh yang mau pakai admedika. Aplikasi BUSUK",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-03-15 19:18:57",
       "tanggal_hari": "2026-03-15",
       "pengguna": "Jahid Husen",
@@ -1323,6 +1380,33 @@
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-14 01:43:05",
+      "tanggal_hari": "2026-03-14",
+      "pengguna": "Peserta123",
+      "rating": 1,
+      "ulasan": "Gabisa login — Reset pin otp nya ga ke kirim",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-03-13 19:49:01",
+      "tanggal_hari": "2026-03-13",
+      "pengguna": "Brorono",
+      "rating": 1,
+      "ulasan": "Aplikasi terburuk — Mau liat benefit aja gak kebuka” ribet bagusan aplikasi yg lama",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-13 03:12:12",
+      "tanggal_hari": "2026-03-13",
+      "pengguna": "Yenny Ramadanu",
+      "rating": 1,
+      "ulasan": "Chat HelpDesk Tidak Berfungsi — Udah dicoba berkali-kali chat helpdesk tulisannya click reply terus. Ini aplikasi apa lebih bisa berguna buat layanan pelanggannya?",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -1353,6 +1437,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-03-10 05:06:46",
+      "tanggal_hari": "2026-03-10",
+      "pengguna": "iiiiiiiiiiiiiiiiioioi",
+      "rating": 1,
+      "ulasan": "OTP — Mau ganti pin dan minta kode otp lewat email atau WA sama sekali gak ada pesan yang masuk 😇 entah ini aplikasi ada yang urus apa enggak",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-03-09 15:19:51",
+      "tanggal_hari": "2026-03-09",
+      "pengguna": "RIKI TRIANTO",
+      "rating": 1,
+      "ulasan": "SAMPAH!!!! — Mau reimburs Bertele-tele sekali!!! lu punya telfon!!! tinggal di telfon kliniknya bangsat!!!!",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-03-09 06:32:40",
       "tanggal_hari": "2026-03-09",
       "pengguna": "Yanuar Nugraha",
@@ -1360,6 +1462,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-09 06:10:57",
+      "tanggal_hari": "2026-03-09",
+      "pengguna": "ajamsndo124",
+      "rating": 1,
+      "ulasan": "Gabisa login — Gabisa login udah reset pin pun sama gabisa masuk",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-03-08 08:39:48",
@@ -1387,6 +1498,24 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-05 07:07:17",
+      "tanggal_hari": "2026-03-05",
+      "pengguna": "smokeymolly",
+      "rating": 1,
+      "ulasan": "Not Functional — Ngirim OTP aja kaga bisa wkwk",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-03-03 19:56:19",
+      "tanggal_hari": "2026-03-03",
+      "pengguna": "Rdwannno",
+      "rating": 2,
+      "ulasan": "Keluhan login — Tidak bisa login, Otp tidak terkirim ke email maupun whatsapp",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-03-03 07:33:54",
@@ -1434,6 +1563,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-03-02 06:00:52",
+      "tanggal_hari": "2026-03-02",
+      "pengguna": "Mellia budiarti",
+      "rating": 1,
+      "ulasan": "App jelek — Mau buka benefit ga kebuka2 balik aja ke app lama. Liat histori ga bsa2",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-03-02 03:41:25",
       "tanggal_hari": "2026-03-02",
       "pengguna": "dr. Arul Qien",
@@ -1441,6 +1579,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-03-02 02:48:10",
+      "tanggal_hari": "2026-03-02",
+      "pengguna": "@6579t",
+      "rating": 1,
+      "ulasan": "Tidak bisa masuk akun — Apk tidak jelas berkali kali login ga bisa masuk",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-03-01 12:46:54",
@@ -1479,6 +1626,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-28 21:58:05",
+      "tanggal_hari": "2026-02-28",
+      "pengguna": "bshakjaoa",
+      "rating": 1,
+      "ulasan": "app gajelas — ga bisa login ga bisa terima otp ga bisa ngapa2in keburu pingsan kocakkk",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-27 05:45:17",
       "tanggal_hari": "2026-02-27",
       "pengguna": "Adrial Fernando",
@@ -1506,6 +1662,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-26 22:14:53",
+      "tanggal_hari": "2026-02-26",
+      "pengguna": "FIRST TIME CUSTOMERSSS",
+      "rating": 1,
+      "ulasan": "Tidak bisa login — Di aplikasi lama, tidak ada pin, hanya password. Sedangkan di aplikasi ini harus ada pin. Aneh kan. Lalu saya coba forgot password, sudah berbulan-bulan coba, tapi tidak masuk2 OTP-nya. Pakai email sudah, pakai whatsapp sudah. \n\nAkhirnya ngadu ke cs, katanya suruh perbarui aplikasi. Sudah saya perbarui, sama saja. Gimana dong solusinya???",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-02-25 12:18:09",
+      "tanggal_hari": "2026-02-25",
+      "pengguna": "Irbnat",
+      "rating": 1,
+      "ulasan": "Aplikasi ga berfungsi — Sebenernya apa sih susahnya bikin aplikasi yang berfungsi sebagaimana mestinya? Separah itu orang-orang yang urusin pembuatan aplikasi sampai kirim OTP saja tidak bisa? Kirim OTP ke WA ga bisa. Kirim ke email juga ga bisa. Anak SMA baru belajar SMTP aja bisa kirim email dari aplikasi. Ini perusahaan ga bisa.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-25 11:30:08",
       "tanggal_hari": "2026-02-25",
       "pengguna": "Ijan Rapsanjani",
@@ -1524,6 +1698,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-24 11:51:08",
+      "tanggal_hari": "2026-02-24",
+      "pengguna": "Chichilusi",
+      "rating": 1,
+      "ulasan": "OTP gak kekirim kirim — Ini aneh si otp bisa gak kekirim2 😮‍💨",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-02-24 02:54:54",
+      "tanggal_hari": "2026-02-24",
+      "pengguna": "Brapp304",
+      "rating": 1,
+      "ulasan": "Kendala terus — Mau registrasi aja susahnya minta ampun",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-23 13:13:03",
       "tanggal_hari": "2026-02-23",
       "pengguna": "Andisoe Pandi",
@@ -1540,6 +1732,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-23 00:02:46",
+      "tanggal_hari": "2026-02-23",
+      "pengguna": "dappppppppppanehduejej",
+      "rating": 1,
+      "ulasan": "Gabisa Login — Gabisa login dan otp ga kekirim2",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-02-22 11:21:35",
@@ -1605,6 +1806,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-17 09:51:42",
+      "tanggal_hari": "2026-02-17",
+      "pengguna": "SIAPA_AJA01011",
+      "rating": 1,
+      "ulasan": "GAK BISA LOGIN — Update apps gk tambah bagus tp tambah luemot e nauzubillah.. ga niat bgt.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-16 17:42:15",
       "tanggal_hari": "2026-02-16",
       "pengguna": "Muhammad Nasruddin",
@@ -1623,6 +1833,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-16 05:24:46",
+      "tanggal_hari": "2026-02-16",
+      "pengguna": "Y0$@",
+      "rating": 1,
+      "ulasan": "Ga Bisa Kebuka Appsnya — barusan update, login, ga kebuka aplikasinya..",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-15 14:55:36",
       "tanggal_hari": "2026-02-15",
       "pengguna": "Iwan fuu",
@@ -1630,6 +1849,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-14 16:16:24",
+      "tanggal_hari": "2026-02-14",
+      "pengguna": "dandirfr",
+      "rating": 1,
+      "ulasan": "forgot pin gamasuk masuk — gabisa masuk apa2. forgot pin pun gapernah sampe tuh email atau WA. ada UAT nya gak nih?",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-02-14 09:47:44",
@@ -1701,6 +1929,15 @@
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-10 16:51:44",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "sebvvahrev",
+      "rating": 1,
+      "ulasan": "sebvvah review zuzur — sudah di update tetep gabisa kebuka aplikasi nya, ngapain buat aplikasi baru kalo ternyata kentank? not so recommend! 👎🏻",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -1803,6 +2040,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-10 03:08:51",
+      "tanggal_hari": "2026-02-10",
+      "pengguna": "Qiellamora",
+      "rating": 1,
+      "ulasan": "BUG — Lemot banget orang udah keburu pingsan.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-09 11:00:32",
       "tanggal_hari": "2026-02-09",
       "pengguna": "Ria Adellia Anwari",
@@ -1830,12 +2076,39 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-08 19:50:41",
+      "tanggal_hari": "2026-02-08",
+      "pengguna": "Fathu Nur",
+      "rating": 1,
+      "ulasan": "Ga jelas — Ga jelaaaas",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-08 11:59:37",
+      "tanggal_hari": "2026-02-08",
+      "pengguna": "rani rina",
+      "rating": 1,
+      "ulasan": "Aplikasi terlemot — Banyak bugs, upload doc lewat iphone ga bisqa. Suka tiba2 keluar, lemot bgt. Ini masukkan ya, dibenerin lah kan budgetnya banyak punya negara",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-08 10:32:13",
       "tanggal_hari": "2026-02-08",
       "pengguna": "Alief Fadhillah",
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-07 18:54:48",
+      "tanggal_hari": "2026-02-07",
+      "pengguna": "ntyaaaaa",
+      "rating": 1,
+      "ulasan": "Sampah — Aplikasi di update tapi makin jancuk!",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -1875,6 +2148,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-04 13:50:49",
+      "tanggal_hari": "2026-02-04",
+      "pengguna": "Rinjaniiiiiiii",
+      "rating": 1,
+      "ulasan": "Bug — Aplikasi sampah",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-02-03 18:27:13",
+      "tanggal_hari": "2026-02-03",
+      "pengguna": "Portogaz",
+      "rating": 1,
+      "ulasan": "App gak bisa login — Gabisa login, gak jelas pin yang dimasukin udah bener tapi suruh coba lagi",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-03 17:36:19",
       "tanggal_hari": "2026-02-03",
       "pengguna": "nastity Tie",
@@ -1882,6 +2173,42 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-03 05:42:24",
+      "tanggal_hari": "2026-02-03",
+      "pengguna": "Crazy_Hydra",
+      "rating": 1,
+      "ulasan": "Payah — Ini aplikasi baru tapi jauh lebih sucks! Masa tidak bisa upload foto, harus dalam pdf!! Yang bener aja lah!!",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-02 20:45:32",
+      "tanggal_hari": "2026-02-02",
+      "pengguna": "Syeniabaity",
+      "rating": 1,
+      "ulasan": "Tidak bisa upload foto dari galeri — Di ios Semakin gabagus aplikasinya, mau upload dari galeri mesti upload ke cloud dulu udah diupload tapi gabisa juga pas mau upload ke aplikasinya. Gimana sih",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-02 14:26:17",
+      "tanggal_hari": "2026-02-02",
+      "pengguna": "Investor dada",
+      "rating": 1,
+      "ulasan": "Lambat — Menunggu balasan pihak asuransi lama banget",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-02 13:34:17",
+      "tanggal_hari": "2026-02-02",
+      "pengguna": "Ahmdnp",
+      "rating": 1,
+      "ulasan": "Otp tidak masuk — Sudah ditunggu sejam tidak ada otp masuk, jadi tidak bisa login. Apk kentank",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-02-02 06:59:51",
@@ -1893,6 +2220,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-02-02 06:43:08",
+      "tanggal_hari": "2026-02-02",
+      "pengguna": "alesna22",
+      "rating": 1,
+      "ulasan": "sampah — sekelas TELKOM bikin aplikasi kaya sampah, gabisa hire engineer berkualitas kah? budget di korupsi anjing!!!",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-02 05:12:09",
+      "tanggal_hari": "2026-02-02",
+      "pengguna": "Lemot sekali appnya",
+      "rating": 1,
+      "ulasan": "Lemot — Susah banget muter terus dan blank, bolak balik login tetep gitu. saya gak bisa claim ini.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-02-01 18:19:01",
       "tanggal_hari": "2026-02-01",
       "pengguna": "Mochamad oga hidayat",
@@ -1900,6 +2245,51 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-02-01 11:14:38",
+      "tanggal_hari": "2026-02-01",
+      "pengguna": "Fahmi bhd",
+      "rating": 1,
+      "ulasan": "Gabisa dipake — Gabisa dipake app nya yaa? Please udh lama banget lo. Tolong di update lagi",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-31 08:55:35",
+      "tanggal_hari": "2026-01-31",
+      "pengguna": "AK Buyer",
+      "rating": 1,
+      "ulasan": "Tidak bisa login — Kenapa setelah pindah ke MyAdMedik@ ini malah tidak mendapatkan kegunaan dari Aplikasi ini ya, lebih bagus aplikasi sebelumnya MyAdMedika karena berfungsi, lah ini mau akses login saja tidak berhasil.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-30 12:29:54",
+      "tanggal_hari": "2026-01-30",
+      "pengguna": "Stifcock",
+      "rating": 1,
+      "ulasan": "Nama besar tapi gembos — saya liat ini telkom kalo buat aplikasi keterlaluan reliabilitynya yah! apa bisa kalian released setidaknya cukup stabil. atau nga usah buat yg baru yg lama diupdate bener aja. atau kalian ganti subkon yg akhirnya merumitkan pengguna… ayo dong katanya bumn",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-30 12:26:24",
+      "tanggal_hari": "2026-01-30",
+      "pengguna": "anandafaried",
+      "rating": 1,
+      "ulasan": "aplikasi banyak bug — gilaaa sekelas salah 1 perusahaan terbesar bikin aplikasi kayak begini? yang bener ajalah bapuk banget ini mau login susah, liat plafond susah, gausah sok2 suruh upgrade kalo apps belom siap. bapuk!👎🏼👎🏼👎🏼\n\nstop lah pake2 buzzer kasih bintang 5, nyatanya aplikasinya bapuk parah!!",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-30 11:21:53",
+      "tanggal_hari": "2026-01-30",
+      "pengguna": "Cilan19",
+      "rating": 1,
+      "ulasan": "Aplikasi Eror — Gagal login terus, sekalinya udah masuk dan klik menu benefit malah muncul blank screen. Udah log out dan log in kembali, sama aja. Help center di WA tidak membantu sama sekali.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-30 10:14:40",
@@ -1956,12 +2346,39 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-27 08:17:40",
+      "tanggal_hari": "2026-01-27",
+      "pengguna": "Lord Achmad",
+      "rating": 1,
+      "ulasan": "Aplikasi gak siap sudah direlease!! — Admedika sebelumnya yang secara fungsi sederhana sudah berjalan normal, malah diganti, DIPAKSA GANTI. Padahal aplikasi penggantinya hanya ready di UI aja, fungsi dasar gak berjalan! Gak pakai SDLC kah? Gak ada testing kah? Gak ada stress test kah? Login dapat error salah PIN. Masukin polis juga error, saya spend 30’ nyari masalahnya apa baru bisa. Cek benefit dapat blank screen sampai hari ini. Saya penasaran setting MVPnya apa ya????",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-01-27 00:38:17",
       "tanggal_hari": "2026-01-27",
       "pengguna": "Data.Unggul Waisantoro",
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-26 20:17:44",
+      "tanggal_hari": "2026-01-26",
+      "pengguna": "azkardhn",
+      "rating": 1,
+      "ulasan": "Blank — Aplikasi rusak udah production aja. Blank aja aplikasinya yg ditampilin. Aplikasi gak jelas.",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-26 17:05:16",
+      "tanggal_hari": "2026-01-26",
+      "pengguna": "Hartbows",
+      "rating": 5,
+      "ulasan": "Aplikasi — Aplikasi barunya lebih cepat loginnya",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -1983,6 +2400,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-25 05:24:49",
+      "tanggal_hari": "2026-01-25",
+      "pengguna": "Sawange",
+      "rating": 1,
+      "ulasan": "GA GUNA — Ga bisa login goblokkk !! Aplikasi busuk ga guna",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-01-24 18:37:35",
       "tanggal_hari": "2026-01-24",
       "pengguna": "Daeng Tata",
@@ -1990,6 +2416,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-24 17:56:08",
+      "tanggal_hari": "2026-01-24",
+      "pengguna": "joo dan tae",
+      "rating": 1,
+      "ulasan": "APLIKASI BUTUT — INI APLIKASI BENER2 BUTUT KAGA JELASSSSSSS .. PERUSAHAAN OON KAGA BEBENAH . KAGA BS LOGIN , BERMASALAH MULU . NIAT APA KAGA SI LU BKIN PERUSAHAAN",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-24 11:46:41",
@@ -2007,6 +2442,15 @@
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 21:26:35",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "arhhaaaaa",
+      "rating": 5,
+      "ulasan": "aplikasi — sangat baik",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2061,6 +2505,42 @@
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 18:15:51",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "BadHercules",
+      "rating": 5,
+      "ulasan": "ok",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 18:08:22",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Zizalea07",
+      "rating": 5,
+      "ulasan": "Lancar Jaya — Mantappp… lancar jaya nih",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 17:45:29",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "HarisLubis",
+      "rating": 5,
+      "ulasan": "MyAdmedika@ — Very useful to help employee for request claim or reimbursement",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-23 17:16:10",
+      "tanggal_hari": "2026-01-23",
+      "pengguna": "Abdul Fatah 234",
+      "rating": 5,
+      "ulasan": "Aplikasi Sangat Membantu — Aplikasi ini sangat membantu dan mudah digunakan. Fitur-fiturnya lengkap, performanya stabil, dan tidak sering force close",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2154,6 +2634,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-22 15:52:16",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "skshsisk",
+      "rating": 5,
+      "ulasan": "apk mudah digunakan👍🏻 — 👍🏻👍🏻👍🏻",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-22 15:24:55",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "221 user",
+      "rating": 5,
+      "ulasan": "Aplikasi — Tampilannya lbh bagus dan fitur yg tersedia lbh lengkap dibanding versi sebelumnya.",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-01-22 13:13:04",
       "tanggal_hari": "2026-01-22",
       "pengguna": "Zuria Arie",
@@ -2161,6 +2659,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-22 13:09:19",
+      "tanggal_hari": "2026-01-22",
+      "pengguna": "Faradnp",
+      "rating": 1,
+      "ulasan": "Gak bisa login — Mana kode otpnyaaa? Berkali2 request otp ke email tp ga masuk2 kodenyaaaa, gak jelas",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-22 13:03:41",
@@ -2196,6 +2703,24 @@
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 17:54:47",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "Diwanda",
+      "rating": 1,
+      "ulasan": "Payah — Cek limit ga bisa cek rs rekanan ga bisa terus guna nya apa aplikasi ini",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-21 16:59:00",
+      "tanggal_hari": "2026-01-21",
+      "pengguna": "DausEff",
+      "rating": 5,
+      "ulasan": "Bermanfaat — Sangat bermanfaat saat butuh berobat (semoga gak perlu sering2 ya😁)",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2280,6 +2805,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-19 17:17:22",
+      "tanggal_hari": "2026-01-19",
+      "pengguna": "mutiaradhiba",
+      "rating": 1,
+      "ulasan": "APP IS NOT READY — app belom ready tapi dr app lama sudah dimigrasikan ke app baru????? gak masuk akal. trus peserta asuransi nya disuruh apa kalau app nya tidak bisa dipakaii??? gak masuk akal",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-18 07:54:57",
+      "tanggal_hari": "2026-01-18",
+      "pengguna": "Abuy Ireng",
+      "rating": 1,
+      "ulasan": "Aplikasi tidak berfungsi — Mau improvement boleh tapi jangan keburu kek gini dong, sama aja merugikan customer.\nAplikasi belum proper sudah diproses release dan customer dipaksa migrasi, mana profesionalismenya.",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-01-17 19:08:24",
       "tanggal_hari": "2026-01-17",
       "pengguna": "OT",
@@ -2296,6 +2839,24 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-17 11:25:08",
+      "tanggal_hari": "2026-01-17",
+      "pengguna": "pendekar_sore",
+      "rating": 1,
+      "ulasan": "Gabisa login lemot parah — Gabisa login, otp gamasuk masuk. Sekali bisa login loading lemot, klik profile blank, benefit blank",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-17 09:22:56",
+      "tanggal_hari": "2026-01-17",
+      "pengguna": "AyyubJr",
+      "rating": 4,
+      "ulasan": "Gak bisa login — Ini app knp dah mending pakek yang lama lo\nGak ada info tiba” suruh gnti apps\nBusuk jir",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-16 15:38:39",
@@ -2370,12 +2931,30 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-15 12:03:47",
+      "tanggal_hari": "2026-01-15",
+      "pengguna": "txllypz",
+      "rating": 1,
+      "ulasan": "Aplikasi gak siap tapi sudah di launching — Buat apa pindah aplikasi my admedika jadi kesini kalau malah lebih jelek. Kalau belum siap launching jangan dilaunching dulu dong. Nyusahin aja. Mau cek benefit sisa berapa jadi ke hambat",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-01-14 23:13:37",
       "tanggal_hari": "2026-01-14",
       "pengguna": "4741 Channel",
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 20:05:07",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "Ayayfay",
+      "rating": 1,
+      "ulasan": "- — Maksain launching dengan fitur sedikit gajelas, jd gada fitur liat obat yg tercover. Hadeuhhhhhhh",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2394,6 +2973,15 @@
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-14 15:15:46",
+      "tanggal_hari": "2026-01-14",
+      "pengguna": "@z26",
+      "rating": 1,
+      "ulasan": "Aplikasi bapuk — parah banget aplikasinya, katanya bisa ngajuin reimburse klaim online, tp dari 22 Nov 2025 sampai 14 Januari 2026 gk ada kejelasan, mendingan kyk biasa pengajuan reimburse lewat HRD, udah tlp ke call center katanya ngapain ngajuin reimburse, lah maliiih kalo kliniknya gk kerjasama gimana!! aneh!!!!",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2442,12 +3030,39 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-13 17:11:46",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "Andirif",
+      "rating": 1,
+      "ulasan": "Gak bisa akses — Susah banget aplikasinya di akses",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-13 15:38:36",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "benipranata",
+      "rating": 1,
+      "ulasan": "Dungu — App dungu, login saja tidak bisa, email tidak masuk.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-01-13 10:20:17",
       "tanggal_hari": "2026-01-13",
       "pengguna": "Ihsan M",
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-13 09:46:51",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "MasBanar",
+      "rating": 5,
+      "ulasan": "Works Well — Aplikasi berjalan lancar, belum menemukan ada kendala saat digunakan",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2467,6 +3082,24 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-13 05:36:07",
+      "tanggal_hari": "2026-01-13",
+      "pengguna": "hngrha",
+      "rating": 1,
+      "ulasan": "Ga bisa login — Mau reset pin, ga dapet2 emailnya. Terus gimana? Berkali2 dicoba masih tetep ga dapet emailnya. Ngapain ganti aplikasi?",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-12 23:29:11",
+      "tanggal_hari": "2026-01-12",
+      "pengguna": "BoT4xs",
+      "rating": 1,
+      "ulasan": "Data Nasabah Tidak tampil — Klo masih percobaan apknya, jgn kita di alihkan ke sini. Login sulit, sekalinya bisa login. Isi aplikasi gak ada data pengguna yang tampil. Menu benefit pengguna polis juga gak tampil. Aplikasi fix dl baru di publis.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-12 21:25:05",
@@ -2494,6 +3127,24 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-12 18:09:29",
+      "tanggal_hari": "2026-01-12",
+      "pengguna": "wongfenghung",
+      "rating": 1,
+      "ulasan": "Login susah — Login susah, masa tiap 7 hari harus reinstall aplikasi biar bisa login. Klo ada bintang 0, udh gue kasih bintang 0 ini.",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-12 10:50:37",
+      "tanggal_hari": "2026-01-12",
+      "pengguna": "nattsli",
+      "rating": 2,
+      "ulasan": "Bug Fixing — jika aplikasi belum siap, jangan di launching dulu lah",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-12 10:20:38",
@@ -2577,6 +3228,33 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-09 08:27:15",
+      "tanggal_hari": "2026-01-09",
+      "pengguna": "LK-4073-0300",
+      "rating": 1,
+      "ulasan": "Aplikasi Jelek Sekali — kenapa ganti Aplikasi malah makin jelek bukannya makin bagus ya ?\nyg dulu lbh murah akses semua Polis yg QQ dgn suami skrg malah repot hanya bisa cek satu” jadi anak kita juga kl mau di cek reimbursement atau mau cek limit harus log in log out, gak jelasss",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 23:19:33",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "Hadeuhhhhh",
+      "rating": 1,
+      "ulasan": "Bedegong — Bedegong ah app teh teu bisa nanaon error we tuluy, nu sblmna kalahkah teu bisa dipake cik atuh euy nu baleg we",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 20:58:01",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "DFS1122",
+      "rating": 1,
+      "ulasan": "Aplikasi buruk — Aplikasi yang buruk, histori layanan yang lama tidak ada, tanya bantuan via chat di aplikasi ga jelas",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-01-08 19:23:10",
       "tanggal_hari": "2026-01-08",
       "pengguna": "Teddy Kuswara",
@@ -2595,12 +3273,39 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-08 11:26:15",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "imuy8182",
+      "rating": 1,
+      "ulasan": "evaluasi — aplikasi baru, mau login perlu reset pin emailnya ga masuk di email dihubungi sana sini gaada solusi",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 10:55:04",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "Pikilsikil",
+      "rating": 1,
+      "ulasan": "MIKIR! — Mending gausah buat aplikasi dah",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-01-08 09:03:18",
       "tanggal_hari": "2026-01-08",
       "pengguna": "nun0 se7en",
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-08 07:24:10",
+      "tanggal_hari": "2026-01-08",
+      "pengguna": "Fadhil Amadan",
+      "rating": 1,
+      "ulasan": "Super downgrade! — Tolong waktu development testing’nya juga dikerjakan dengan benar!",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2613,6 +3318,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-07 21:42:54",
+      "tanggal_hari": "2026-01-07",
+      "pengguna": "aifa1234",
+      "rating": 3,
+      "ulasan": "incomplete claim — aku ada incomplete claim, ga bisa upload revisi keterangannya gagal terus maless, padahal internet sudah ok, kenceng karena pakai wifi kantor, bentuk file nya jg aman",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2026-01-07 20:16:33",
       "tanggal_hari": "2026-01-07",
       "pengguna": "Azizul Umam",
@@ -2622,6 +3336,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-07 17:40:53",
+      "tanggal_hari": "2026-01-07",
+      "pengguna": "adeliaoct",
+      "rating": 1,
+      "ulasan": "Terjelek — Stressful bgt tiap login kok pin dianggap salah terus. Ganti pin baru juga tetap salah. Tolong jangan anggap enteng masalah login dan pin ini. Ayo segera diperbaiki",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-07 17:18:29",
+      "tanggal_hari": "2026-01-07",
+      "pengguna": "joardiant",
+      "rating": 1,
+      "ulasan": "Gak bisa login — Sudah reset pin berkali2 masih gk bs login",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-01-07 17:00:12",
       "tanggal_hari": "2026-01-07",
       "pengguna": "arianto makassar",
@@ -2629,6 +3361,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-07 10:13:32",
+      "tanggal_hari": "2026-01-07",
+      "pengguna": "rawrbbbb",
+      "rating": 2,
+      "ulasan": "error — tidak bisa login tidak bisa registrasi",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-07 06:06:51",
@@ -2665,6 +3406,33 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 15:07:40",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "F1245",
+      "rating": 1,
+      "ulasan": "Rusaak — Cacat aplikasi, kebanyakan di markup sih anggarannya..",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 14:12:01",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "niaazis",
+      "rating": 1,
+      "ulasan": "👎🏻👎🏻👎🏻👎🏻👎🏻 — Aplikasi parah reset pin gamasuk",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-06 11:24:29",
+      "tanggal_hari": "2026-01-06",
+      "pengguna": "Raditte",
+      "rating": 1,
+      "ulasan": "DOWNGRADE — Ini aplikasi diganti tapi malah tidak bisa buka apa apa pas lagi dibutuhi n, login susah, cek polis susah, better pakai yang lama saja!",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-06 10:54:32",
@@ -2730,6 +3498,51 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-05 16:19:22",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "mewo222",
+      "rating": 1,
+      "ulasan": "susah — ga bisa login, reset pin OTP ga masuk ke email, CS susah dihubungi",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 15:38:24",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Iqballllllllllllllllllllll",
+      "rating": 1,
+      "ulasan": "Tidakk bisa login — Pin sudah betul tapi tetap tidak bisa login",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 15:04:34",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "justagustinus",
+      "rating": 1,
+      "ulasan": "Jelek — Aplikasi jelek, gagal login terus, OTP tidak terkirim",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 13:58:03",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Trisno73",
+      "rating": 1,
+      "ulasan": "Aplikasi Aneh — Aplikasi yang aneh . 1 menit sebelumnya sudah bisa login masuk dan dimenit selanjutnya diminta masukan data dari awal kembali serta tidak ada respon ketika diinput datanya",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-05 12:59:01",
+      "tanggal_hari": "2026-01-05",
+      "pengguna": "Ruthhhg",
+      "rating": 1,
+      "ulasan": "Error — Error di regis gk bisa, otp gk dikirim2 aneh banget deh aplikasinya",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-01-05 11:53:56",
       "tanggal_hari": "2026-01-05",
       "pengguna": "Eko Ariyanto (Masbro)",
@@ -2766,6 +3579,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-04 19:38:04",
+      "tanggal_hari": "2026-01-04",
+      "pengguna": "User Admedika",
+      "rating": 1,
+      "ulasan": "Ngga niat bikin aplikasi nih — Ya allah mening balikin lagi ke admedika minimal bisa di pake deh",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-04 19:18:59",
+      "tanggal_hari": "2026-01-04",
+      "pengguna": "SerigalaMadu",
+      "rating": 1,
+      "ulasan": "Tidak bisa Login — Tidak bisa login, padahal di aplikasi lama ga ada masalah. Aplikasi ini selalu stuck disaat masukin pin.\nDengan info notifikasi  \" Silahkan Coba Lagi \"",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-01-04 09:24:33",
       "tanggal_hari": "2026-01-04",
       "pengguna": "Santosa Pambudi",
@@ -2773,6 +3604,24 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-04 08:32:00",
+      "tanggal_hari": "2026-01-04",
+      "pengguna": "Septian Nurcahyo",
+      "rating": 1,
+      "ulasan": "Tidak Bisa Login — Sekelas Admedika buat aplikasi seperti ini sangat payah, tidak bisa login berbulan bulan, sangat2 payah",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-03 17:15:54",
+      "tanggal_hari": "2026-01-03",
+      "pengguna": "Ak_gooner",
+      "rating": 1,
+      "ulasan": "Tidak bisa login — Sudah reset, Pin tidak bisa terus",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-03 13:01:46",
@@ -2802,6 +3651,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2026-01-03 07:50:24",
+      "tanggal_hari": "2026-01-03",
+      "pengguna": "arif9393",
+      "rating": 1,
+      "ulasan": "Tidak bisa login — Password sudah di reset 2x tetap saja tidak bisa login",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2026-01-03 02:33:48",
       "tanggal_hari": "2026-01-03",
       "pengguna": "ABLx",
@@ -2809,6 +3667,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-02 15:43:06",
+      "tanggal_hari": "2026-01-02",
+      "pengguna": "loveeverything00",
+      "rating": 1,
+      "ulasan": "APLIKASI BURIK — ngapain gua tanya login pake email sama pin? sedangkan daftar aja ga pake email sama pin",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2026-01-02 09:54:30",
@@ -2835,6 +3702,24 @@
       "rating": 2,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2026-01-02 08:48:40",
+      "tanggal_hari": "2026-01-02",
+      "pengguna": "Isn888",
+      "rating": 1,
+      "ulasan": "Aplikasi lemot — Aplikasi lemot , yutub lancar aplikasi lain lancar , ini buka profil aja lama , login aja susah , aplikasi blom siap udah di release,",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2026-01-02 08:38:49",
+      "tanggal_hari": "2026-01-02",
+      "pengguna": "NelsonSen",
+      "rating": 2,
+      "ulasan": "Aplikasi — Cacat aplikasinya! Huuu regist gabisa bisa gmn si :)",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2901,12 +3786,39 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-12-22 10:34:52",
+      "tanggal_hari": "2025-12-22",
+      "pengguna": "Ichwillys",
+      "rating": 1,
+      "ulasan": "Pengalaman pertama menggunakan aplikasi my admedika — Aplikasi berat dan login susah mempersulit user. Tolong diperbaiki",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2025-12-22 10:13:46",
+      "tanggal_hari": "2025-12-22",
+      "pengguna": "L4444192874",
+      "rating": 1,
+      "ulasan": "Bug — Tidak ada respond saat mencoba login dengan email dan pin yang sesuai. Halaman stuck di input pin",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2025-12-07 09:21:23",
       "tanggal_hari": "2025-12-07",
       "pengguna": "Ruang Baca Ags",
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-12-03 21:38:10",
+      "tanggal_hari": "2025-12-03",
+      "pengguna": "R ET ydhrh",
+      "rating": 1,
+      "ulasan": "Ngakak so hard!! — Sebelumnya gbisa cek sisa limit sekarang gabisa upload foto untuk bukti reimburs… duh kl bukan krn kerjasama dg perusahaan males bgt pake ini",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2928,12 +3840,57 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-11-25 10:17:04",
+      "tanggal_hari": "2025-11-25",
+      "pengguna": "idudadipake",
+      "rating": 1,
+      "ulasan": "Login issue — Login aja ga bisa, masukin pin bilangnya silahkan coba lagi",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2025-11-21 16:32:50",
       "tanggal_hari": "2025-11-21",
       "pengguna": "yuliono Otb",
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-19 09:15:37",
+      "tanggal_hari": "2025-11-19",
+      "pengguna": "Elga.rm",
+      "rating": 4,
+      "ulasan": "Icon menu sudah normal — Langsung gerak cepat aplikasi sudah terupdate dan sekarang sudah kembali muncul kembali icon-icon menu. Well done",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-17 22:09:15",
+      "tanggal_hari": "2025-11-17",
+      "pengguna": "Wisnu broto",
+      "rating": 1,
+      "ulasan": "Kecewa — Claim sudah 5 bulan tidak diproses. Buat apa aplikasi",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-17 16:20:47",
+      "tanggal_hari": "2025-11-17",
+      "pengguna": "akh kharda",
+      "rating": 1,
+      "ulasan": "Hilang — Menu Data klaim nya hilang trs bagaimana untuk klaim yg sedang proses ?",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-17 14:39:04",
+      "tanggal_hari": "2025-11-17",
+      "pengguna": "stv.wjn",
+      "rating": 1,
+      "ulasan": "Pengecekan dokumen — Analyst sangat tidak teliti mengecek dokumen yg sdh di submit. Status jd incomplete dan masih minta dokumen yg sama padahal sudah di upload",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -2964,12 +3921,66 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-11-16 05:51:52",
+      "tanggal_hari": "2025-11-16",
+      "pengguna": "Aditpeking",
+      "rating": 1,
+      "ulasan": "Aneh — Habis update kenapa menu claim history dan reimburse di bar atas jd ilang?",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-14 14:53:47",
+      "tanggal_hari": "2025-11-14",
+      "pengguna": "Jasonnnnnnnnnn11",
+      "rating": 1,
+      "ulasan": "LOGIN AJA GABISA — Lemot parah",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
+      "tanggal_wib": "2025-11-14 14:15:42",
+      "tanggal_hari": "2025-11-14",
+      "pengguna": "Gaktau!",
+      "rating": 1,
+      "ulasan": "Apk busuk — Sinilah gw codongin",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-13 13:33:52",
+      "tanggal_hari": "2025-11-13",
+      "pengguna": "tdbdkwkcb",
+      "rating": 1,
+      "ulasan": "lemot — tampilan doang yg udah ok. appnya masih lemot, masa pas ke menu penting masih loading web view. cape pake app nya",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-12 11:14:16",
+      "tanggal_hari": "2025-11-12",
+      "pengguna": "holyfieldA",
+      "rating": 1,
+      "ulasan": "Aplikasi tersampah — Dok difoto langsung, si analyst komplain buram, mau upload aplikasinya tidak bekerja.",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-11-11 16:51:41",
       "tanggal_hari": "2025-11-11",
       "pengguna": "SUDARSONO",
       "rating": 2,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-11-05 20:02:54",
+      "tanggal_hari": "2025-11-05",
+      "pengguna": "Ngege",
+      "rating": 1,
+      "ulasan": "Aplikasi baru makin jelek — Ganti aplikasi harusny jadi lebih bagus, tpi ini malah makin jelek, mau ganti peserta harus lewat profile dlu, padahal aplikasi lama bisa lngsung dri halaman home.\nTampilannya jg ga lebih bagus, UI/UX nya ga jelas",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3018,6 +4029,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-10-03 08:53:12",
+      "tanggal_hari": "2025-10-03",
+      "pengguna": "Marzy van Muskie",
+      "rating": 1,
+      "ulasan": "Ga bisa login — Pas minta input PIN jawabannya silahkan coba kembali",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2025-10-02 23:48:50",
       "tanggal_hari": "2025-10-02",
       "pengguna": "Ahmad Paudji H.S",
@@ -3045,12 +4065,30 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-09-29 11:53:29",
+      "tanggal_hari": "2025-09-29",
+      "pengguna": "iklan yg mengecewakan",
+      "rating": 1,
+      "ulasan": "Login Bermasalah — Gabisa login, udh reset password ttp ga bisa. Semoga saat migrasi per 1 januari aplikasi sudh lancar jaya. Semangat perbaikannya 👍🏻",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2025-09-28 17:11:11",
       "tanggal_hari": "2025-09-28",
       "pengguna": "Ricky Ramdani",
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-25 15:54:55",
+      "tanggal_hari": "2025-09-25",
+      "pengguna": "BlueOcean25",
+      "rating": 1,
+      "ulasan": "Tidak bisa cari list provider — App sampah, mau cari list provider aja susah, customer service tidak membantu.",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3096,6 +4134,15 @@
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-09-11 10:00:25",
+      "tanggal_hari": "2025-09-11",
+      "pengguna": "Kenxz__",
+      "rating": 1,
+      "ulasan": "Banyak error — Aplikasi rusak",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3243,6 +4290,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-08-08 15:47:14",
+      "tanggal_hari": "2025-08-08",
+      "pengguna": "piiisil",
+      "rating": 5,
+      "ulasan": "good — aplikasi sangat bagus dan berguna",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-08-08 15:45:31",
       "tanggal_hari": "2025-08-08",
       "pengguna": "Pyuliastuti12",
@@ -3387,6 +4443,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-06-18 11:43:46",
+      "tanggal_hari": "2025-06-18",
+      "pengguna": "Alexander W. Gontha",
+      "rating": 2,
+      "ulasan": "Cuma ganti tampilan — Inimah IT nya cuma nge-refactor front end nya aja, back end nya masih dibiarin bobrok💀\n\nLemot bener anjai",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-13 06:57:54",
+      "tanggal_hari": "2025-06-13",
+      "pengguna": "Kunthi Dewi",
+      "rating": 1,
+      "ulasan": "Rating nya pakai buzzer — Yg ngasih rating ⭐️5 buzzer nya AdMedika sendiri 😂🤣 bukannya benerin aplikasi nya malah ngerepotin karyawan/buzzer. Geli baca komen yg ⭐️5",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-06-11 17:46:57",
       "tanggal_hari": "2025-06-11",
       "pengguna": "puji astuti",
@@ -3441,6 +4515,24 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-06-02 13:52:05",
+      "tanggal_hari": "2025-06-02",
+      "pengguna": "fortuna febi fajri",
+      "rating": 5,
+      "ulasan": "Aplikasi memudahkan — Jadi tambah gampang, mau claim, cek benefit dll jadi jelas. Nyari RS yang terdaftar juga banyak dan ada dimana-mana Good!",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-06-02 13:29:25",
+      "tanggal_hari": "2025-06-02",
+      "pengguna": "shavira s",
+      "rating": 5,
+      "ulasan": "Helpful — Aplikasi yang sangat membantu dan cepat tanggap dalam proses claim reimbursement",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-06-02 11:20:58",
       "tanggal_hari": "2025-06-02",
       "pengguna": "Yusup Rismunawar",
@@ -3477,6 +4569,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-21 11:59:44",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "GustinaYanti",
+      "rating": 5,
+      "ulasan": "Bagus Banget — Cepat proses claim, jelas proses tahapan sampai dengan pembayaran, bisa tau info mengenai info mengenai fasilitas kesehatan",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-05-21 11:34:58",
       "tanggal_hari": "2025-05-21",
       "pengguna": "Rahmad Marketing",
@@ -3486,12 +4587,30 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-21 10:51:22",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "Wardhanj",
+      "rating": 5,
+      "ulasan": "Jaringan Provider — Sangat membantu sekali dlm mencari rekanan AdMedika yg deket dr rumah. Recomended bgt dehhhh!!",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-05-21 10:47:00",
       "tanggal_hari": "2025-05-21",
       "pengguna": "Dayatullah Datull",
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-21 10:29:01",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "alvianidev",
+      "rating": 5,
+      "ulasan": "Kesehatan — Sangat membantu",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3513,12 +4632,39 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-21 10:12:31",
+      "tanggal_hari": "2025-05-21",
+      "pengguna": "dilaudia",
+      "rating": 5,
+      "ulasan": "Good — Merasa terlindungi kalo udah pake cashless AdMedika. Jadi mempermudah cek seluruh proses penjaminan di Mobile Apps. Wajib banget punya Apps nya!",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
+    },
+    {
       "tanggal_wib": "2025-05-21 10:12:18",
       "tanggal_hari": "2025-05-21",
       "pengguna": "Yessi",
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 12:17:27",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "nick.nobita",
+      "rating": 5,
+      "ulasan": "Asuransi — Sangat membantu proses claim di rumah sakit",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 11:13:11",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "Sifa Sayekti",
+      "rating": 5,
+      "ulasan": "Layanan Aplikasi — Proses reimburse lebih mudah dan makin digital",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3531,12 +4677,75 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-19 10:49:00",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "Nadita Putri",
+      "rating": 5,
+      "ulasan": "Nice App! — sangat usefull dan memudahkan bagi pengguna",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 10:38:34",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "Juli14n",
+      "rating": 5,
+      "ulasan": "Salah satu Lokal health apps terbaik — Fitur2 sangat membantu untuk support proses segala kebutuhan benefit asuransi kesehatan saya dan keluarga",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 10:34:03",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "nono.20",
+      "rating": 5,
+      "ulasan": "good — aplikasi baru lebih user friendly",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 10:26:10",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "NLF26",
+      "rating": 5,
+      "ulasan": "Nida Lesti Fauziah — Aplikasinya Keren 👍🏻",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 10:24:51",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "Andree5",
+      "rating": 5,
+      "ulasan": "Sangat memuaskan — Aplikasi sangat memuaskan yang sering saya gunakan",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-19 10:13:54",
+      "tanggal_hari": "2025-05-19",
+      "pengguna": "Risssss99",
+      "rating": 5,
+      "ulasan": "Aplikasi sangat membantu — Sangat membantu dan mudah digunakan",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-05-15 20:13:48",
       "tanggal_hari": "2025-05-15",
       "pengguna": "Akhmad Yanuar",
       "rating": 1,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-09 13:11:39",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "Siscauli10",
+      "rating": 5,
+      "ulasan": "Keren — Mau tau info apa saja sekarang lebih mudah dan clear. Bravo AdMedika!",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3549,6 +4758,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-09 10:35:25",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "Ardnold",
+      "rating": 5,
+      "ulasan": "Aplikasi Admedika — Aplikasi sangat membantu",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-05-09 10:21:34",
       "tanggal_hari": "2025-05-09",
       "pengguna": "Dwi Halilintar",
@@ -3558,12 +4776,48 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-09 09:55:43",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "EkoMaulana",
+      "rating": 5,
+      "ulasan": "Aplikasi Mudah di gunakan — Mudah mencari rumah sakit terdekat melalui aplikasi",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-09 09:49:46",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "faidaf",
+      "rating": 5,
+      "ulasan": "GOOD APPS — Simple but helpful. The app makes it easy to check my coverage, find nearby clinics, and manage claims. Everything I need is just a few taps away, very convenient!",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-05-09 09:26:18",
       "tanggal_hari": "2025-05-09",
       "pengguna": "I Putu Panji Maulana",
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-09 09:12:29",
+      "tanggal_hari": "2025-05-09",
+      "pengguna": "mutiara natiqoh",
+      "rating": 5,
+      "ulasan": "aplikasi — tampilan aplikasi sangat baguss🫶🏻",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 17:30:58",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Shilhana",
+      "rating": 5,
+      "ulasan": "semakin dimudahkan — Lebih baru tampilan ok dan lebih gampang untuk claim",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3585,12 +4839,30 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-08 11:28:38",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Alifinna Mayshadika",
+      "rating": 5,
+      "ulasan": "kemudahan cek limit benefit — sekarang jadi gampang untuk cek limit benefit, keren👍🏻",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-05-08 11:21:01",
       "tanggal_hari": "2025-05-08",
       "pengguna": "Wilman Herdiansyah",
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-05-08 10:48:33",
+      "tanggal_hari": "2025-05-08",
+      "pengguna": "Abidin zayn",
+      "rating": 5,
+      "ulasan": "Fitur provider & benefit — Fitur provider terdekat sangaytmembantu sekali bagi saya untuk melihat rumah sakit rekanan admedika dan kita bisa melihat manfaat benefit kita di aplikasi ini",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3648,6 +4920,15 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-05-07 14:09:12",
+      "tanggal_hari": "2025-05-07",
+      "pengguna": "Kal.Sha",
+      "rating": 5,
+      "ulasan": "Sangat membantu — Sangat membantu, nice",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-04-23 15:12:02",
       "tanggal_hari": "2025-04-23",
       "pengguna": "Ghozy",
@@ -3675,6 +4956,33 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-04-22 09:55:36",
+      "tanggal_hari": "2025-04-22",
+      "pengguna": "hfj*",
+      "rating": 1,
+      "ulasan": "Ga jelas app — Udah bayar asuransi nya, App berat, ga jalan, ngak ada pun perbaikan dri developernya",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-04-10 09:50:24",
+      "tanggal_hari": "2025-04-10",
+      "pengguna": "Nesput",
+      "rating": 1,
+      "ulasan": "Aplikasi Error — Serius sekelas telkom bikin aplikasi begini? Malu ya sekelas yg namanya perusahaan telekomunikasi tp bikin aplikasi aja bapuk. Mau scan nggak kebuka, profil nggak kebuka, harus selalu force close. Kalau nggak siap bikin aplikasi jgn jualan dulu. Perbaiki dulu sistem aplikasinya baru ditawarin ke perusahaan.",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-04-07 22:38:37",
+      "tanggal_hari": "2025-04-07",
+      "pengguna": "MM-no-name",
+      "rating": 1,
+      "ulasan": "UX-nya buruk, Aplikasi lemot, — aplikasi anak perusahaannya telkom UX-nya gak ada yg asik, pilihan menunya bingungin dan ribet, aplikasi lemot sering error, parsing datanya kadang engk keluar harus force close apps agar kembali normal, memudahkan engk juga, ribet pakai claimnya, claim perawatan apapun standar administrasi yang harus ditulis adalah standar rawat inap, sekelas telkom ya harusnya bisa lebih baik,",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-03-27 12:33:56",
       "tanggal_hari": "2025-03-27",
       "pengguna": "Richi Wijaya",
@@ -3682,6 +4990,15 @@
       "ulasan": "",
       "platform": "Android (Play Store)",
       "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-21 17:20:04",
+      "tanggal_hari": "2025-03-21",
+      "pengguna": "Top elevn trash",
+      "rating": 1,
+      "ulasan": "Admedika sampah — Sampah. Mau scan QR di KF ga kebuka. Chat CE ga solutif muter muter doang. Sampah ni apps",
+      "platform": "iOS (App Store)",
+      "kategori": "IT"
     },
     {
       "tanggal_wib": "2025-03-20 06:56:46",
@@ -3699,6 +5016,15 @@
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-03-13 15:48:14",
+      "tanggal_hari": "2025-03-13",
+      "pengguna": "kyunggage",
+      "rating": 1,
+      "ulasan": "Lola — Aplikasi lelet, banyak errornya gak jelas",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3738,12 +5064,30 @@
       "kategori": "NON IT"
     },
     {
+      "tanggal_wib": "2025-02-13 06:10:43",
+      "tanggal_hari": "2025-02-13",
+      "pengguna": "Farizmys",
+      "rating": 5,
+      "ulasan": "Good — Aplikasi sangat membantu mendapatkan informasi benefit kepesertaan",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
       "tanggal_wib": "2025-02-02 16:27:14",
       "tanggal_hari": "2025-02-02",
       "pengguna": "Dany Ariwibowo Ariwibowo",
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2025-01-24 21:25:44",
+      "tanggal_hari": "2025-01-24",
+      "pengguna": "Firman assalam",
+      "rating": 1,
+      "ulasan": "Penipuan — Aplikasi penipu",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3762,6 +5106,15 @@
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-12-20 13:33:40",
+      "tanggal_hari": "2024-12-20",
+      "pengguna": "Deannnnn11233",
+      "rating": 5,
+      "ulasan": "Mantap — Mantap kali",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
@@ -3834,6 +5187,15 @@
       "rating": 5,
       "ulasan": "",
       "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-08 12:11:21",
+      "tanggal_hari": "2024-08-08",
+      "pengguna": "Boni Firnanda",
+      "rating": 5,
+      "ulasan": "Aplikasi — Aplikasinya keren👍🏻",
+      "platform": "iOS (App Store)",
       "kategori": "NON IT"
     },
     {
