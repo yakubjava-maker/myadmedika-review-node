@@ -20,6 +20,7 @@ const KEYWORDS_IT = [
   'bugs',
   'bug',
   'pin',
+  'popup',
 ];
 
 function kategorikanUlasan(teks) {
