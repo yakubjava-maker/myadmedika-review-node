@@ -19,6 +19,7 @@ const KEYWORDS_IT = [
   'mobile',
   'bugs',
   'bug',
+  'pin',
 ];
 
 function kategorikanUlasan(teks) {
