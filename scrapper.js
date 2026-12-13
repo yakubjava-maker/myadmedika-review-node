@@ -21,6 +21,7 @@ const KEYWORDS_IT = [
   'bug',
   'pin',
   'popup',
+  'password',
 ];
 
 function kategorikanUlasan(teks) {
