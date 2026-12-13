@@ -172,9 +172,11 @@
             <option value="50">50</option>
             <option value="100">100</option>
           </select>
-          <button type="button" class="page-btn" id="prevPageBtn">‹ Sebelumnya</button>
+          <button type="button" class="page-btn" id="firstPageBtn" title="Halaman Pertama">«</button>
+          <button type="button" class="page-btn" id="prevPageBtn" title="Halaman Sebelumnya">‹ Sebelumnya</button>
           <span id="pageIndicator" style="font-weight:600; color:var(--text);">Hal 1 / 1</span>
-          <button type="button" class="page-btn" id="nextPageBtn">Berikutnya ›</button>
+          <button type="button" class="page-btn" id="nextPageBtn" title="Halaman Berikutnya">Berikutnya ›</button>
+          <button type="button" class="page-btn" id="lastPageBtn" title="Halaman Terakhir">»</button>
         </div>
       </div>
     </div>
@@ -371,8 +373,10 @@
         `Menampilkan ${fromNum.toLocaleString('id-ID')}–${endIdx.toLocaleString('id-ID')} dari ${totalItems.toLocaleString('id-ID')} ulasan`;
       document.getElementById('pageIndicator').textContent =
         `Hal ${currentPage.toLocaleString('id-ID')} / ${totalPages.toLocaleString('id-ID')}`;
+      document.getElementById('firstPageBtn').disabled = currentPage <= 1;
       document.getElementById('prevPageBtn').disabled = currentPage <= 1;
       document.getElementById('nextPageBtn').disabled = currentPage >= totalPages;
+      document.getElementById('lastPageBtn').disabled = currentPage >= totalPages;
     }
 
     function applyFilters() {
@@ -407,6 +411,13 @@
       renderTable();
     });
 
+    document.getElementById('firstPageBtn').addEventListener('click', () => {
+      if (currentPage > 1) {
+        currentPage = 1;
+        renderTable();
+      }
+    });
+
     document.getElementById('prevPageBtn').addEventListener('click', () => {
       if (currentPage > 1) {
         currentPage -= 1;
@@ -418,6 +429,14 @@
       const totalPages = Math.max(1, Math.ceil(filteredReviews.length / pageSize));
       if (currentPage < totalPages) {
         currentPage += 1;
+        renderTable();
+      }
+    });
+
+    document.getElementById('lastPageBtn').addEventListener('click', () => {
+      const totalPages = Math.max(1, Math.ceil(filteredReviews.length / pageSize));
+      if (currentPage < totalPages) {
+        currentPage = totalPages;
         renderTable();
       }
     });
