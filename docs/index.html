@@ -45,13 +45,47 @@
     .badge { padding: 4px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; display: inline-block; }
     .badge-it { background: #fee2e2; color: var(--it); }
     .badge-nonit { background: #dbeafe; color: var(--nonit); }
+    .pagination {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    .pagination-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .page-btn {
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .page-btn:hover:not(:disabled) {
+      background: #f1f5f9;
+    }
+    .page-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
       <div>
-        <h1>Monitoring Rating &amp; Ulasan Aplikasi MyAdMedika</h1>
+        <h1>Monitoring Rating &amp; Bintang Aplikasi MyAdMedika</h1>
         <div class="updated" id="lastUpdated">Memuat data...</div>
       </div>
     </header>
@@ -128,6 +162,7 @@
           <tbody id="reviewsTable"></tbody>
         </table>
       </div>
+
       <div class="pagination">
         <div id="pageInfo">Menampilkan 0–0 dari 0 ulasan</div>
         <div class="pagination-controls">
@@ -147,6 +182,9 @@
 
   <script>
     let allReviews = [];
+    let filteredReviews = [];
+    let currentPage = 1;
+    let pageSize = 20;
     let categoryChartInstance = null;
     let dailyChartInstance = null;
 
@@ -173,6 +211,8 @@
         allReviews = Array.isArray(json)
           ? json
           : (json.rows || json.reviews || []);
+        filteredReviews = [...allReviews];
+        currentPage = 1;
 
         const formattedUpdate = formatUpdatedAt(json.updated_at);
         const updatedText = formattedUpdate
@@ -182,7 +222,7 @@
 
         renderMetrics(allReviews, json.ratings_summary || null);
         renderCharts(allReviews);
-        renderTable(allReviews);
+        renderTable();
       } catch (err) {
         document.getElementById('lastUpdated').textContent = 'Gagal memuat data.json. Pastikan workflow scraper sudah dijalankan.';
         console.error(err);
@@ -301,18 +341,38 @@
       });
     }
 
-    function renderTable(data) {
+    function renderTable() {
       const tbody = document.getElementById('reviewsTable');
-      tbody.innerHTML = data.slice(0, 200).map(r => `
-        <tr>
-          <td>${escapeHtml(getTanggalHari(r))}</td>
-          <td>${escapeHtml(r.pengguna || '-')}</td>
-          <td>${escapeHtml(r.platform || '-')}</td>
-          <td>${'★'.repeat(Number(r.rating || 0))}</td>
-          <td><span class="badge ${r.kategori === 'IT' ? 'badge-it' : 'badge-nonit'}">${r.kategori}</span></td>
-          <td>${escapeHtml(r.ulasan || '')}</td>
-        </tr>
-      `).join('');
+      const totalItems = filteredReviews.length;
+      const totalPages = Math.max(1, Math.ceil(totalItems / pageSize));
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      const startIdx = (currentPage - 1) * pageSize;
+      const endIdx = Math.min(startIdx + pageSize, totalItems);
+      const pageItems = filteredReviews.slice(startIdx, endIdx);
+
+      if (totalItems === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" style="text-align:center; color:var(--muted); padding:20px;">Tidak ada ulasan yang sesuai dengan filter.</td></tr>';
+      } else {
+        tbody.innerHTML = pageItems.map(r => `
+          <tr>
+            <td>${escapeHtml(getTanggalHari(r))}</td>
+            <td>${escapeHtml(r.pengguna || '-')}</td>
+            <td>${escapeHtml(r.platform || '-')}</td>
+            <td>${'★'.repeat(Number(r.rating || 0))}</td>
+            <td><span class="badge ${r.kategori === 'IT' ? 'badge-it' : 'badge-nonit'}">${r.kategori}</span></td>
+            <td>${escapeHtml(r.ulasan || '')}</td>
+          </tr>
+        `).join('');
+      }
+
+      const fromNum = totalItems === 0 ? 0 : startIdx + 1;
+      document.getElementById('pageInfo').textContent =
+        `Menampilkan ${fromNum.toLocaleString('id-ID')}–${endIdx.toLocaleString('id-ID')} dari ${totalItems.toLocaleString('id-ID')} ulasan`;
+      document.getElementById('pageIndicator').textContent =
+        `Hal ${currentPage.toLocaleString('id-ID')} / ${totalPages.toLocaleString('id-ID')}`;
+      document.getElementById('prevPageBtn').disabled = currentPage <= 1;
+      document.getElementById('nextPageBtn').disabled = currentPage >= totalPages;
     }
 
     function applyFilters() {
@@ -320,7 +380,7 @@
       const cat = document.getElementById('categoryFilter').value;
       const plat = document.getElementById('platformFilter').value;
 
-      const filtered = allReviews.filter(r => {
+      filteredReviews = allReviews.filter(r => {
         const matchCat = cat === 'ALL' || r.kategori === cat;
         const matchPlat = plat === 'ALL' || r.platform === plat;
         const matchText = !q ||
@@ -328,7 +388,9 @@
           (r.pengguna || '').toLowerCase().includes(q);
         return matchCat && matchPlat && matchText;
       });
-      renderTable(filtered);
+
+      currentPage = 1;
+      renderTable();
     }
 
     function escapeHtml(str) {
@@ -338,6 +400,27 @@
     document.getElementById('searchInput').addEventListener('input', applyFilters);
     document.getElementById('categoryFilter').addEventListener('change', applyFilters);
     document.getElementById('platformFilter').addEventListener('change', applyFilters);
+
+    document.getElementById('pageSizeSelect').addEventListener('change', (e) => {
+      pageSize = Number(e.target.value) || 20;
+      currentPage = 1;
+      renderTable();
+    });
+
+    document.getElementById('prevPageBtn').addEventListener('click', () => {
+      if (currentPage > 1) {
+        currentPage -= 1;
+        renderTable();
+      }
+    });
+
+    document.getElementById('nextPageBtn').addEventListener('click', () => {
+      const totalPages = Math.max(1, Math.ceil(filteredReviews.length / pageSize));
+      if (currentPage < totalPages) {
+        currentPage += 1;
+        renderTable();
+      }
+    });
 
     loadDashboard();
   </script>
