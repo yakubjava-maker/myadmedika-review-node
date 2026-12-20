@@ -1,19 +1,28 @@
 {
-  "updated_at": "20/12/2026, 18.38.06 WIB",
-  "total": 350,
+  "updated_at": "20/12/2026, 23.50.25 WIB",
+  "total": 351,
   "ratings_summary": {
     "android": {
-      "total_ratings": 854,
-      "avg_rating": 2.34
+      "total_ratings": 855,
+      "avg_rating": 2.33
     },
     "ios": {
       "total_ratings": 353,
       "avg_rating": 2.06
     },
-    "total_ratings": 1207,
-    "avg_rating": 2.26
+    "total_ratings": 1208,
+    "avg_rating": 2.25
   },
   "rows": [
+    {
+      "tanggal_wib": "2026-12-19 19:06:04",
+      "tanggal_hari": "2026-12-19",
+      "pengguna": "achman ashari",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
     {
       "tanggal_wib": "2026-12-10 14:36:32",
       "tanggal_hari": "2026-12-10",
