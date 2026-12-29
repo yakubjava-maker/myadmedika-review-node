@@ -1,19 +1,28 @@
 {
-  "updated_at": "29/12/2026, 08.29.30 WIB",
-  "total": 352,
+  "updated_at": "29/12/2026, 21.33.18 WIB",
+  "total": 353,
   "ratings_summary": {
     "android": {
-      "total_ratings": 857,
-      "avg_rating": 2.33
+      "total_ratings": 858,
+      "avg_rating": 2.31
     },
     "ios": {
       "total_ratings": 354,
       "avg_rating": 2.06
     },
-    "total_ratings": 1211,
-    "avg_rating": 2.25
+    "total_ratings": 1212,
+    "avg_rating": 2.24
   },
   "rows": [
+    {
+      "tanggal_wib": "2026-12-28 18:45:37",
+      "tanggal_hari": "2026-12-28",
+      "pengguna": "Agoezz dinand (e'no)",
+      "rating": 1,
+      "ulasan": "",
+      "platform": "Android (Play Store)",
+      "kategori": "NON IT"
+    },
     {
       "tanggal_wib": "2026-12-24 00:11:09",
       "tanggal_hari": "2026-12-24",
