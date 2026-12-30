@@ -1,16 +1,16 @@
 {
-  "updated_at": "30/12/2026, 11.55.00 WIB",
-  "total": 353,
+  "updated_at": "30/12/2026, 20.40.48 WIB",
+  "total": 354,
   "ratings_summary": {
     "android": {
       "total_ratings": 858,
       "avg_rating": 2.31
     },
     "ios": {
-      "total_ratings": 354,
+      "total_ratings": 353,
       "avg_rating": 2.06
     },
-    "total_ratings": 1212,
+    "total_ratings": 1211,
     "avg_rating": 2.24
   },
   "rows": [
@@ -3188,6 +3188,15 @@
       "pengguna": "Boni Firnanda",
       "rating": 5,
       "ulasan": "Aplikasi — Aplikasinya keren👍🏻",
+      "platform": "iOS (App Store)",
+      "kategori": "NON IT"
+    },
+    {
+      "tanggal_wib": "2024-08-07 10:56:08",
+      "tanggal_hari": "2024-08-07",
+      "pengguna": "Adeeekk",
+      "rating": 5,
+      "ulasan": "Tampilan kereen👏👏 — 🫶🫶🫶🫶🫶",
       "platform": "iOS (App Store)",
       "kategori": "NON IT"
     }
