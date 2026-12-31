@@ -1,5 +1,5 @@
 {
-  "updated_at": "31/12/2026, 06.50.41 WIB",
+  "updated_at": "31/12/2026, 11.58.53 WIB",
   "total": 354,
   "ratings_summary": {
     "android": {
@@ -7,10 +7,10 @@
       "avg_rating": 2.31
     },
     "ios": {
-      "total_ratings": 354,
+      "total_ratings": 353,
       "avg_rating": 2.06
     },
-    "total_ratings": 1212,
+    "total_ratings": 1211,
     "avg_rating": 2.24
   },
   "rows": [
